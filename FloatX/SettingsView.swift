@@ -1,1 +1,183 @@
-aW1wb3J0IFN3aWZ0VUkKCnN0cnVjdCBTZXR0aW5nc1ZpZXc6IFZpZXcgewogICAgQEVudmlyb25tZW50T2JqZWN0IHZhciBzdGF0ZTogQXBwU3RhdGUKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBzaG93UmVzZXRBbGVydCA9IGZhbHNlCgogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICAgICAgRm9ybSB7CiAgICAgICAgICAgIFNlY3Rpb24oIuOCteOCpOODieODkOODvCIpIHsKICAgICAgICAgICAgICAgIEhTdGFjayB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgi5bmFIikKICAgICAgICAgICAgICAgICAgICBTbGlkZXIodmFsdWU6IEJpbmRpbmcoCiAgICAgICAgICAgICAgICAgICAgICAgIGdldDogeyBzdGF0ZS5zZXR0aW5ncy5zaWRlYmFyV2lkdGggfSwKICAgICAgICAgICAgICAgICAgICAgICAgc2V0OiB7IHN0YXRlLnNldHRpbmdzLnNpZGViYXJXaWR0aCA9ICQwIH0KICAgICAgICAgICAgICAgICAgICApLCBpbjogMjQwLi4uMzYwLCBzdGVwOiAxMCkKICAgICAgICAgICAgICAgICAgICBUZXh0KCJcKEludChzdGF0ZS5zZXR0aW5ncy5zaWRlYmFyV2lkdGgpKXB0IikKICAgICAgICAgICAgICAgICAgICAgICAgLmZvcmVncm91bmRDb2xvciguZ3JheSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgU2VjdGlvbigi6KGo56S644GZ44KL44OE44O844OrIikgewogICAgICAgICAgICAgICAgVG9nZ2xlKCLpm7vljZMiLCBpc09uOiBCaW5kaW5nKAogICAgICAgICAgICAgICAgICAgIGdldDogeyBzdGF0ZS5zZXR0aW5ncy5zaG93Q2FsY3VsYXRvciB9LAogICAgICAgICAgICAgICAgICAgIHNldDogeyBzdGF0ZS5zZXR0aW5ncy5zaG93Q2FsY3VsYXRvciA9ICQwIH0pKQogICAgICAgICAgICAgICAgVG9nZ2xlKCLjg6Hjg6IiLCBpc09uOiBCaW5kaW5nKAogICAgICAgICAgICAgICAgICAgIGdldDogeyBzdGF0ZS5zZXR0aW5ncy5zaG93TWVtbyB9LAogICAgICAgICAgICAgICAgICAgIHNldDogeyBzdGF0ZS5zZXR0aW5ncy5zaG93TWVtbyA9ICQwIH0pKQogICAgICAgICAgICAgICAgVG9nZ2xlKCLjgr/jgqTjg57jg7wiLCBpc09uOiBCaW5kaW5nKAogICAgICAgICAgICAgICAgICAgIGdldDogeyBzdGF0ZS5zZXR0aW5ncy5zaG93VGltZXIgfSwKICAgICAgICAgICAgICAgICAgICBzZXQ6IHsgc3RhdGUuc2V0dGluZ3Muc2hvd1RpbWVyID0gJDAgfSkpCiAgICAgICAgICAgICAgICBUb2dnbGUoIuaknOe0oiIsIGlzT246IEJpbmRpbmcoCiAgICAgICAgICAgICAgICAgICAgZ2V0OiB7IHN0YXRlLnNldHRpbmdzLnNob3dTZWFyY2ggfSwKICAgICAgICAgICAgICAgICAgICBzZXQ6IHsgc3RhdGUuc2V0dGluZ3Muc2hvd1NlYXJjaCA9ICQwIH0pKQogICAgICAgICAgICAgICAgVG9nZ2xlKCLmmYLoqIgiLCBpc09uOiBCaW5kaW5nKAogICAgICAgICAgICAgICAgICAgIGdldDogeyBzdGF0ZS5zZXR0aW5ncy5zaG93Q2xvY2sgfSwKICAgICAgICAgICAgICAgICAgICBzZXQ6IHsgc3RhdGUuc2V0dGluZ3Muc2hvd0Nsb2NrID0gJDAgfSkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFNlY3Rpb24oIuODquODs+OCr+euoeeQhiIpIHsKICAgICAgICAgICAgICAgIExpbmtNYW5hZ2VWaWV3KCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgU2VjdGlvbiB7CiAgICAgICAgICAgICAgICBCdXR0b24oIuODquODs+OCr+OBqOioreWumuOCkuWIneacn+WMliIsIHJvbGU6IC5kZXN0cnVjdGl2ZSkgewogICAgICAgICAgICAgICAgICAgIHNob3dSZXNldEFsZXJ0ID0gdHJ1ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGZvb3RlcjogewogICAgICAgICAgICAgICAgVGV4dCgi44OX44Oq44K744OD44OI44Go6Kit5a6a44KS5Yid5pyf54q25oWL44Gr5oi744GX44G+44GZ77yI44Oh44Oi44Gv5q6L44KK44G+44GZ77yJ44CCIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICAuYWxlcnQoIuWIneacn+WMluOBl+OBvuOBmeOBi++8nyIsIGlzUHJlc2VudGVkOiAkc2hvd1Jlc2V0QWxlcnQpIHsKICAgICAgICAgICAgQnV0dG9uKCLjgq3jg6Pjg7Pjgrvjg6siLCByb2xlOiAuY2FuY2VsKSB7fQogICAgICAgICAgICBCdXR0b24oIuWIneacn+WMliIsIHJvbGU6IC5kZXN0cnVjdGl2ZSkgeyBzdGF0ZS5yZXNldExpbmtzQW5kU2V0dGluZ3MoKSB9CiAgICAgICAgfQogICAgfQp9CgovLyBNQVJLOiAtIOODquODs+OCr+OBrui/veWKoOODu+WJiumZpOODu+S4puOBs+abv+OBiOODu+OBiuawl+OBq+WFpeOCiu+8iOiHquWLleS4puOBs+abv+OBiOOBquOBl++8iQoKc3RydWN0IExpbmtNYW5hZ2VWaWV3OiBWaWV3IHsKICAgIEBFbnZpcm9ubWVudE9iamVjdCB2YXIgc3RhdGU6IEFwcFN0YXRlCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgbmV3TmFtZSA9ICIiCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgbmV3U2NoZW1lID0gIiIKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBuZXdXZWIgPSAiIgogICAgQFN0YXRlIHByaXZhdGUgdmFyIHN0b3JlUXVlcnkgPSAiIgogICAgQFN0YXRlIHByaXZhdGUgdmFyIHN0b3JlUmVzdWx0czogW1N0b3JlQXBwXSA9IFtdCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgc3RvcmVNZXNzYWdlID0gIiIKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBzdG9yZVNlYXJjaGluZyA9IGZhbHNlCgogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICAgICAgRm9yRWFjaChzdGF0ZS5saW5rcy5pbmRpY2VzLCBpZDogXC5zZWxmKSB7IGkgaW4KICAgICAgICAgICAgSFN0YWNrKHNwYWNpbmc6IDgpIHsKICAgICAgICAgICAgICAgIEJ1dHRvbiB7CiAgICAgICAgICAgICAgICAgICAgc3RhdGUudG9nZ2xlRmF2b3JpdGUoaSkKICAgICAgICAgICAgICAgIH0gbGFiZWw6IHsKICAgICAgICAgICAgICAgICAgICBJbWFnZShzeXN0ZW1OYW1lOiBzdGF0ZS5saW5rc1tpXS5pc0Zhdm9yaXRlID8gInN0YXIuZmlsbCIgOiAic3RhciIpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3Ioc3RhdGUubGlua3NbaV0uaXNGYXZvcml0ZSA/IC55ZWxsb3cgOiAuZ3JheSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5idXR0b25TdHlsZSgucGxhaW4pCiAgICAgICAgICAgICAgICBMaW5rSWNvblZpZXcobGluazogc3RhdGUubGlua3NbaV0sIHNpemU6IDMyKQogICAgICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDIpIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KHN0YXRlLmxpbmtzW2ldLm5hbWUpCiAgICAgICAgICAgICAgICAgICAgVGV4dChzdGF0ZS5saW5rc1tpXS5zY2hlbWVVUkwuaXNFbXB0eSA/IHN0YXRlLmxpbmtzW2ldLndlYlVSTCA6IHN0YXRlLmxpbmtzW2ldLnNjaGVtZVVSTCkKICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQoLmNhcHRpb24pLmZvcmVncm91bmRDb2xvciguZ3JheSkubGluZUxpbWl0KDEpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgQnV0dG9uIHsgc3RhdGUubW92ZUxpbmtVcChpKSB9IGxhYmVsOiB7IEltYWdlKHN5c3RlbU5hbWU6ICJjaGV2cm9uLnVwIikgfQogICAgICAgICAgICAgICAgICAgIC5idXR0b25TdHlsZSgucGxhaW4pCiAgICAgICAgICAgICAgICAgICAgLmRpc2FibGVkKGkgPT0gMCkKICAgICAgICAgICAgICAgIEJ1dHRvbiB7IHN0YXRlLm1vdmVMaW5rRG93bihpKSB9IGxhYmVsOiB7IEltYWdlKHN5c3RlbU5hbWU6ICJjaGV2cm9uLmRvd24iKSB9CiAgICAgICAgICAgICAgICAgICAgLmJ1dHRvblN0eWxlKC5wbGFpbikKICAgICAgICAgICAgICAgICAgICAuZGlzYWJsZWQoaSA9PSBzdGF0ZS5saW5rcy5jb3VudCAtIDEpCiAgICAgICAgICAgICAgICBCdXR0b24ocm9sZTogLmRlc3RydWN0aXZlKSB7IHN0YXRlLmRlbGV0ZUxpbmsoYXQ6IGkpIH0gbGFiZWw6IHsKICAgICAgICAgICAgICAgICAgICBJbWFnZShzeXN0ZW1OYW1lOiAidHJhc2giKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmJ1dHRvblN0eWxlKC5wbGFpbikKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDgpIHsKICAgICAgICAgICAgVGV4dCgi5paw44GX44GE44Oq44Oz44KvIikuZm9udCguaGVhZGxpbmUpCiAgICAgICAgICAgIFRleHRGaWVsZCgi5ZCN5YmN77yI5L6L77ya6YqA6KGM44Ki44OX44Oq77yJIiwgdGV4dDogJG5ld05hbWUpCiAgICAgICAgICAgIFRleHRGaWVsZCgi44Ki44OX44Oq44GuVVJM44K544Kt44O844Og77yI5Lu75oSP44CC5L6L77yabXliYW5rOi8v77yJIiwgdGV4dDogJG5ld1NjaGVtZSkKICAgICAgICAgICAgICAgIC5hdXRvY2FwaXRhbGl6YXRpb24oLm5vbmUpCiAgICAgICAgICAgIFRleHRGaWVsZCgiV2ViIFVSTO+8iOS+i++8mmh0dHBzOi8vZXhhbXBsZS5jb23vvIkiLCB0ZXh0OiAkbmV3V2ViKQogICAgICAgICAgICAgICAgLmF1dG9jYXBpdGFsaXphdGlvbigubm9uZSkKICAgICAgICAgICAgQnV0dG9uKCLov73liqAiKSB7CiAgICAgICAgICAgICAgICBsZXQgbmFtZSA9IG5ld05hbWUudHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXMpCiAgICAgICAgICAgICAgICBndWFyZCAhbmFtZS5pc0VtcHR5LAogICAgICAgICAgICAgICAgICAgICAgIShuZXdTY2hlbWUudHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXMpLmlzRW1wdHkgJiYKICAgICAgICAgICAgICAgICAgICAgICAgbmV3V2ViLnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzKS5pc0VtcHR5KSBlbHNlIHsgcmV0dXJuIH0KICAgICAgICAgICAgICAgIHN0YXRlLmFkZExpbmsobmFtZTogbmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NoZW1lVVJMOiBuZXdTY2hlbWUudHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXMpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3ZWJVUkw6IG5ld1dlYi50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlcykpCiAgICAgICAgICAgICAgICBuZXdOYW1lID0gIiI7IG5ld1NjaGVtZSA9ICIiOyBuZXdXZWIgPSAiIgogICAgICAgICAgICB9CiAgICAgICAgICAgIC5idXR0b25TdHlsZSguYm9yZGVyZWRQcm9taW5lbnQpCiAgICAgICAgICAgIFRleHQoIuOCueOCreODvOODoOOBp+mWi+OBkeOBquOBhOWgtOWQiOOBr1dlYiBVUkzjgYzplovjgY3jgb7jgZnjgILjgrnjgq3jg7zjg6Djga/jgqLjg5fjg6rjgavjgojjgaPjgabpgZXjgYbjga7jgafjgIHlhazlvI/mg4XloLHjgafnorroqo3jgZfjgabjgY/jgaDjgZXjgYTjgIIiKQogICAgICAgICAgICAgICAgLmZvbnQoLmNhcHRpb24pLmZvcmVncm91bmRDb2xvciguZ3JheSkKICAgICAgICB9CiAgICAgICAgLnBhZGRpbmcoLnZlcnRpY2FsLCA2KQoKICAgICAgICBWU3RhY2soYWxpZ25tZW50OiAubGVhZGluZywgc3BhY2luZzogOCkgewogICAgICAgICAgICBUZXh0KCJBcHAgU3RvcmXjgafmjqLjgZfjgabov73liqAiKS5mb250KC5oZWFkbGluZSkKICAgICAgICAgICAgSFN0YWNrIHsKICAgICAgICAgICAgICAgIFRleHRGaWVsZCgi44Ki44OX44Oq5ZCN77yI5L6L77yaTElOReOAgeWkqeawl+OAgembu+i7iu+8iSIsIHRleHQ6ICRzdG9yZVF1ZXJ5KQogICAgICAgICAgICAgICAgICAgIC5hdXRvY2FwaXRhbGl6YXRpb24oLm5vbmUpCiAgICAgICAgICAgICAgICBCdXR0b24oc3RvcmVTZWFyY2hpbmcgPyAi5qSc57Si5Lit4oCmIiA6ICLmpJzntKIiKSB7CiAgICAgICAgICAgICAgICAgICAgc3RvcmVTZWFyY2hpbmcgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgc3RvcmVNZXNzYWdlID0gIiIKICAgICAgICAgICAgICAgICAgICBzdGF0ZS5zZWFyY2hTdG9yZUFwcHModGVybTogc3RvcmVRdWVyeSkgeyBhcHBzIGluCiAgICAgICAgICAgICAgICAgICAgICAgIHN0b3JlU2VhcmNoaW5nID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgc3RvcmVSZXN1bHRzID0gYXBwcwogICAgICAgICAgICAgICAgICAgICAgICBpZiBhcHBzLmlzRW1wdHkgeyBzdG9yZU1lc3NhZ2UgPSAi6KaL44Gk44GL44KK44G+44Gb44KT44Gn44GX44Gf44CC5Yil44Gu6KiA6JGJ44Gn6Kmm44GX44Gm44GP44Gg44GV44GE44CCIiB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmJ1dHRvblN0eWxlKC5ib3JkZXJlZFByb21pbmVudCkKICAgICAgICAgICAgICAgIC5kaXNhYmxlZChzdG9yZVNlYXJjaGluZyB8fCBzdG9yZVF1ZXJ5LnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzKS5pc0VtcHR5KQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICFzdG9yZU1lc3NhZ2UuaXNFbXB0eSB7CiAgICAgICAgICAgICAgICBUZXh0KHN0b3JlTWVzc2FnZSkuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZENvbG9yKC5ncmVlbikKICAgICAgICAgICAgfQogICAgICAgICAgICBGb3JFYWNoKHN0b3JlUmVzdWx0cykgeyBhcHAgaW4KICAgICAgICAgICAgICAgIEhTdGFjayhzcGFjaW5nOiAxMCkgewogICAgICAgICAgICAgICAgICAgIEdyb3VwIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgbGV0IHMgPSBhcHAuYXJ0d29ya1VybDEwMCA/PyBhcHAuYXJ0d29ya1VybDUxMiwgbGV0IHVybCA9IFVSTChzdHJpbmc6IHMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFzeW5jSW1hZ2UodXJsOiB1cmwpIHsgcGhhc2UgaW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2ggcGhhc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhc2UgLnN1Y2Nlc3MobGV0IGltYWdlKToKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaW1hZ2UucmVzaXphYmxlKCkuc2NhbGVkVG9GaWxsKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0OgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb2xvci5ncmF5Lm9wYWNpdHkoMC4zKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbG9yLmdyYXkub3BhY2l0eSgwLjMpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLmZyYW1lKHdpZHRoOiA0MCwgaGVpZ2h0OiA0MCkKICAgICAgICAgICAgICAgICAgICAuY2xpcFNoYXBlKFJvdW5kZWRSZWN0YW5nbGUoY29ybmVyUmFkaXVzOiA5KSkKICAgICAgICAgICAgICAgICAgICBWU3RhY2soYWxpZ25tZW50OiAubGVhZGluZywgc3BhY2luZzogMikgewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGFwcC50cmFja05hbWUpLmxpbmVMaW1pdCgxKQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGFwcC5hcnRpc3ROYW1lKS5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpLmxpbmVMaW1pdCgxKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgICAgIEJ1dHRvbigi6L+95YqgIikgewogICAgICAgICAgICAgICAgICAgICAgICBpZiBzdGF0ZS5hZGRTdG9yZUFwcChhcHApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0b3JlTWVzc2FnZSA9ICLjgIxcKGFwcC50cmFja05hbWUp44CN44KS6L+95Yqg44GX44G+44GX44GfIgogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RvcmVNZXNzYWdlID0gIuOAjFwoYXBwLnRyYWNrTmFtZSnjgI3jga/jgZnjgafjgavov73liqDmuIjjgb/jgafjgZkiCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLmJ1dHRvblN0eWxlKC5ib3JkZXJlZCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5wYWRkaW5nKC52ZXJ0aWNhbCwgMikKICAgICAgICAgICAgfQogICAgICAgICAgICBUZXh0KCLov73liqDjgZfjgZ/jgqLjg5fjg6rjga/jgIFVUkzjgrnjgq3jg7zjg6DjgoTjg6bjg4vjg5Djg7zjgrXjg6vjg6rjg7Pjgq/jgavlr77lv5zjgZfjgabjgYTjgovloLTlkIjjgavjgqLjg5fjg6rmnKzkvZPjgYzplovjgY3jgb7jgZnjgILlr77lv5zjgZfjgabjgYTjgarjgYTloLTlkIjjga/jgIFBcHAgU3RvcmXjga7jg5rjg7zjgrjjgoRXZWLjgYzplovjgY/jgZPjgajjgYzjgYLjgorjgb7jgZnjgIIiKQogICAgICAgICAgICAgICAgLmZvbnQoLmNhcHRpb24pLmZvcmVncm91bmRDb2xvciguZ3JheSkKICAgICAgICB9CiAgICAgICAgLnBhZGRpbmcoLnZlcnRpY2FsLCA2KQoKICAgIH0KfQo=
+import SwiftUI
+
+struct SettingsView: View {
+    @EnvironmentObject var state: AppState
+    @State private var showResetAlert = false
+
+    var body: some View {
+        Form {
+            Section("サイドバー") {
+                HStack {
+                    Text("幅")
+                    Slider(value: Binding(
+                        get: { state.settings.sidebarWidth },
+                        set: { state.settings.sidebarWidth = $0 }
+                    ), in: 240...360, step: 10)
+                    Text("\(Int(state.settings.sidebarWidth))pt")
+                        .foregroundColor(.gray)
+                }
+            }
+
+            Section("表示するツール") {
+                Toggle("電卓", isOn: Binding(
+                    get: { state.settings.showCalculator },
+                    set: { state.settings.showCalculator = $0 }))
+                Toggle("メモ", isOn: Binding(
+                    get: { state.settings.showMemo },
+                    set: { state.settings.showMemo = $0 }))
+                Toggle("タイマー", isOn: Binding(
+                    get: { state.settings.showTimer },
+                    set: { state.settings.showTimer = $0 }))
+                Toggle("検索", isOn: Binding(
+                    get: { state.settings.showSearch },
+                    set: { state.settings.showSearch = $0 }))
+                Toggle("時計", isOn: Binding(
+                    get: { state.settings.showClock },
+                    set: { state.settings.showClock = $0 }))
+            }
+
+            Section("リンク管理") {
+                LinkManageView()
+            }
+
+            Section {
+                Button("リンクと設定を初期化", role: .destructive) {
+                    showResetAlert = true
+                }
+            } footer: {
+                Text("プリセットと設定を初期状態に戻します（メモは残ります）。")
+            }
+        }
+        .alert("初期化しますか？", isPresented: $showResetAlert) {
+            Button("キャンセル", role: .cancel) {}
+            Button("初期化", role: .destructive) { state.resetLinksAndSettings() }
+        }
+    }
+}
+
+// MARK: - リンクの追加・削除・並び替え・お気に入り（自動並び替えなし）
+
+struct LinkManageView: View {
+    @EnvironmentObject var state: AppState
+    @State private var newName = ""
+    @State private var newScheme = ""
+    @State private var newWeb = ""
+    @State private var storeQuery = ""
+    @State private var storeResults: [StoreApp] = []
+    @State private var storeMessage = ""
+    @State private var storeSearching = false
+
+    var body: some View {
+        ForEach(state.links.indices, id: \.self) { i in
+            HStack(spacing: 8) {
+                Button {
+                    state.toggleFavorite(i)
+                } label: {
+                    Image(systemName: state.links[i].isFavorite ? "star.fill" : "star")
+                        .foregroundColor(state.links[i].isFavorite ? .yellow : .gray)
+                }
+                .buttonStyle(.plain)
+                LinkIconView(link: state.links[i], size: 32)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(state.links[i].name)
+                    Text(state.links[i].schemeURL.isEmpty ? state.links[i].webURL : state.links[i].schemeURL)
+                        .font(.caption).foregroundColor(.gray).lineLimit(1)
+                }
+                Spacer()
+                Button { state.moveLinkUp(i) } label: { Image(systemName: "chevron.up") }
+                    .buttonStyle(.plain)
+                    .disabled(i == 0)
+                Button { state.moveLinkDown(i) } label: { Image(systemName: "chevron.down") }
+                    .buttonStyle(.plain)
+                    .disabled(i == state.links.count - 1)
+                Button(role: .destructive) { state.deleteLink(at: i) } label: {
+                    Image(systemName: "trash")
+                }
+                .buttonStyle(.plain)
+            }
+        }
+
+        VStack(alignment: .leading, spacing: 8) {
+            Text("新しいリンク").font(.headline)
+            TextField("名前（例：銀行アプリ）", text: $newName)
+            TextField("アプリのURLスキーム（任意。例：mybank://）", text: $newScheme)
+                .autocapitalization(.none)
+            TextField("Web URL（例：https://example.com）", text: $newWeb)
+                .autocapitalization(.none)
+            Button("追加") {
+                let name = newName.trimmingCharacters(in: .whitespaces)
+                guard !name.isEmpty,
+                      !(newScheme.trimmingCharacters(in: .whitespaces).isEmpty &&
+                        newWeb.trimmingCharacters(in: .whitespaces).isEmpty) else { return }
+                state.addLink(name: name,
+                              schemeURL: newScheme.trimmingCharacters(in: .whitespaces),
+                              webURL: newWeb.trimmingCharacters(in: .whitespaces))
+                newName = ""; newScheme = ""; newWeb = ""
+            }
+            .buttonStyle(.borderedProminent)
+            Text("スキームで開けない場合はWeb URLが開きます。スキームはアプリによって違うので、公式情報で確認してください。")
+                .font(.caption).foregroundColor(.gray)
+        }
+        .padding(.vertical, 6)
+
+        VStack(alignment: .leading, spacing: 8) {
+            Text("App Storeで探して追加").font(.headline)
+            HStack {
+                TextField("アプリ名（例：LINE、天気、電車）", text: $storeQuery)
+                    .autocapitalization(.none)
+                Button(storeSearching ? "検索中…" : "検索") {
+                    storeSearching = true
+                    storeMessage = ""
+                    state.searchStoreApps(term: storeQuery) { apps in
+                        storeSearching = false
+                        storeResults = apps
+                        if apps.isEmpty { storeMessage = "見つかりませんでした。別の言葉で試してください。" }
+                    }
+                }
+                .buttonStyle(.borderedProminent)
+                .disabled(storeSearching || storeQuery.trimmingCharacters(in: .whitespaces).isEmpty)
+            }
+            if !storeMessage.isEmpty {
+                Text(storeMessage).font(.caption).foregroundColor(.green)
+            }
+            ForEach(storeResults) { app in
+                HStack(spacing: 10) {
+                    Group {
+                        if let s = app.artworkUrl100 ?? app.artworkUrl512, let url = URL(string: s) {
+                            AsyncImage(url: url) { phase in
+                                switch phase {
+                                case .success(let image):
+                                    image.resizable().scaledToFill()
+                                default:
+                                    Color.gray.opacity(0.3)
+                                }
+                            }
+                        } else {
+                            Color.gray.opacity(0.3)
+                        }
+                    }
+                    .frame(width: 40, height: 40)
+                    .clipShape(RoundedRectangle(cornerRadius: 9))
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(app.trackName).lineLimit(1)
+                        Text(app.artistName).font(.caption).foregroundColor(.gray).lineLimit(1)
+                    }
+                    Spacer()
+                    Button("追加") {
+                        if state.addStoreApp(app) {
+                            storeMessage = "「\(app.trackName)」を追加しました"
+                        } else {
+                            storeMessage = "「\(app.trackName)」はすでに追加済みです"
+                        }
+                    }
+                    .buttonStyle(.bordered)
+                }
+                .padding(.vertical, 2)
+            }
+            Text("追加したアプリは、URLスキームやユニバーサルリンクに対応している場合にアプリ本体が開きます。対応していない場合は、App StoreのページやWebが開くことがあります。")
+                .font(.caption).foregroundColor(.gray)
+        }
+        .padding(.vertical, 6)
+
+    }
+}
