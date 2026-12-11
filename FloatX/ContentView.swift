@@ -1,1 +1,315 @@
-aW1wb3J0IFN3aWZ0VUkKCmVudW0gTWFpblRhYjogU3RyaW5nLCBDYXNlSXRlcmFibGUgewogICAgY2FzZSBob21lLCBjYWxjdWxhdG9yLCBtZW1vLCB0aW1lciwgc2VhcmNoLCBjbG9jaywgc2V0dGluZ3MKCiAgICB2YXIgdGl0bGU6IFN0cmluZyB7CiAgICAgICAgc3dpdGNoIHNlbGYgewogICAgICAgIGNhc2UgLmhvbWU6IHJldHVybiAi44Op44Oz44OB44Oj44O8IgogICAgICAgIGNhc2UgLmNhbGN1bGF0b3I6IHJldHVybiAi6Zu75Y2TIgogICAgICAgIGNhc2UgLm1lbW86IHJldHVybiAi44Oh44OiIgogICAgICAgIGNhc2UgLnRpbWVyOiByZXR1cm4gIuOCv+OCpOODnuODvCIKICAgICAgICBjYXNlIC5zZWFyY2g6IHJldHVybiAi5qSc57SiIgogICAgICAgIGNhc2UgLmNsb2NrOiByZXR1cm4gIuaZguioiCIKICAgICAgICBjYXNlIC5zZXR0aW5nczogcmV0dXJuICLoqK3lrpoiCiAgICAgICAgfQogICAgfQoKICAgIHZhciBpY29uOiBTdHJpbmcgewogICAgICAgIHN3aXRjaCBzZWxmIHsKICAgICAgICBjYXNlIC5ob21lOiByZXR1cm4gInNxdWFyZS5ncmlkLjJ4MiIKICAgICAgICBjYXNlIC5jYWxjdWxhdG9yOiByZXR1cm4gInBsdXNtaW51cyIKICAgICAgICBjYXNlIC5tZW1vOiByZXR1cm4gIm5vdGUudGV4dCIKICAgICAgICBjYXNlIC50aW1lcjogcmV0dXJuICJ0aW1lciIKICAgICAgICBjYXNlIC5zZWFyY2g6IHJldHVybiAibWFnbmlmeWluZ2dsYXNzIgogICAgICAgIGNhc2UgLmNsb2NrOiByZXR1cm4gImNsb2NrIgogICAgICAgIGNhc2UgLnNldHRpbmdzOiByZXR1cm4gImdlYXJzaGFwZSIKICAgICAgICB9CiAgICB9Cn0KCmV4dGVuc2lvbiBDb2xvciB7CiAgICBzdGF0aWMgbGV0IGZ4TmF2eSA9IENvbG9yKHJlZDogMC4wMywgZ3JlZW46IDAuMDYsIGJsdWU6IDAuMTMpCiAgICBzdGF0aWMgbGV0IGZ4UGFuZWwgPSBDb2xvcihyZWQ6IDAuMDYsIGdyZWVuOiAwLjExLCBibHVlOiAwLjIyKQogICAgc3RhdGljIGxldCBmeENhcmQgPSBDb2xvcihyZWQ6IDAuMDksIGdyZWVuOiAwLjE2LCBibHVlOiAwLjMwKQogICAgc3RhdGljIGxldCBmeEFjY2VudCA9IENvbG9yKHJlZDogMC4yMCwgZ3JlZW46IDAuNTIsIGJsdWU6IDEuMDApCn0KCnN0cnVjdCBDb250ZW50VmlldzogVmlldyB7CiAgICBARW52aXJvbm1lbnRPYmplY3QgdmFyIHN0YXRlOiBBcHBTdGF0ZQogICAgQFN0YXRlIHByaXZhdGUgdmFyIHNpZGViYXJPcGVuID0gZmFsc2UKICAgIEBTdGF0ZSBwcml2YXRlIHZhciB0YWI6IE1haW5UYWIgPSAuaG9tZQoKICAgIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgICAgIFpTdGFjayhhbGlnbm1lbnQ6IC5sZWFkaW5nKSB7CiAgICAgICAgICAgIE5hdmlnYXRpb25TdGFjayB7CiAgICAgICAgICAgICAgICBHcm91cCB7CiAgICAgICAgICAgICAgICAgICAgc3dpdGNoIHRhYiB7CiAgICAgICAgICAgICAgICAgICAgY2FzZSAuaG9tZTogTGF1bmNoZXJIb21lVmlldygpCiAgICAgICAgICAgICAgICAgICAgY2FzZSAuY2FsY3VsYXRvcjogQ2FsY3VsYXRvclZpZXcoKQogICAgICAgICAgICAgICAgICAgIGNhc2UgLm1lbW86IE1lbW9WaWV3KCkKICAgICAgICAgICAgICAgICAgICBjYXNlIC50aW1lcjogVGltZXJWaWV3KCkKICAgICAgICAgICAgICAgICAgICBjYXNlIC5zZWFyY2g6IFNlYXJjaFZpZXcoKQogICAgICAgICAgICAgICAgICAgIGNhc2UgLmNsb2NrOiBDbG9ja1ZpZXcoKQogICAgICAgICAgICAgICAgICAgIGNhc2UgLnNldHRpbmdzOiBTZXR0aW5nc1ZpZXcoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5uYXZpZ2F0aW9uVGl0bGUoIkZMT0FUIFgiKQogICAgICAgICAgICAgICAgLm5hdmlnYXRpb25CYXJUaXRsZURpc3BsYXlNb2RlKC5pbmxpbmUpCiAgICAgICAgICAgICAgICAudG9vbGJhciB7CiAgICAgICAgICAgICAgICAgICAgVG9vbGJhckl0ZW0ocGxhY2VtZW50OiAubmF2aWdhdGlvbkJhckxlYWRpbmcpIHsKICAgICAgICAgICAgICAgICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdpdGhBbmltYXRpb24oLmVhc2VJbk91dChkdXJhdGlvbjogMC4yNSkpIHsgc2lkZWJhck9wZW4gPSB0cnVlIH0KICAgICAgICAgICAgICAgICAgICAgICAgfSBsYWJlbDogewogICAgICAgICAgICAgICAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogInNpZGViYXIubGVhZGluZyIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8vIOW3puerr+OCueODr+OCpOODl+eUqOOBrumAj+aYjuOCueODiOODquODg+ODl++8iOOCouODl+ODquWGheOBruOBv+acieWKueOAgmlPU+OBruS7leanmOS4iuOAgeS7luOCouODl+ODquOBruS4iuOBq+OBr+WHuuOBm+OBquOBhO+8iQogICAgICAgICAgICBpZiAhc2lkZWJhck9wZW4gewogICAgICAgICAgICAgICAgSFN0YWNrKHNwYWNpbmc6IDApIHsKICAgICAgICAgICAgICAgICAgICBSZWN0YW5nbGUoKQogICAgICAgICAgICAgICAgICAgICAgICAuZmlsbChDb2xvci5jbGVhcikKICAgICAgICAgICAgICAgICAgICAgICAgLmZyYW1lKHdpZHRoOiAyNikKICAgICAgICAgICAgICAgICAgICAgICAgLmNvbnRlbnRTaGFwZShSZWN0YW5nbGUoKSkKICAgICAgICAgICAgICAgICAgICAgICAgLmdlc3R1cmUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBEcmFnR2VzdHVyZShtaW5pbXVtRGlzdGFuY2U6IDgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLm9uRW5kZWQgeyB2YWx1ZSBpbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiB2YWx1ZS50cmFuc2xhdGlvbi53aWR0aCA+IDMwIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdpdGhBbmltYXRpb24oLmVhc2VJbk91dChkdXJhdGlvbjogMC4yNSkpIHsgc2lkZWJhck9wZW4gPSB0cnVlIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIFNwYWNlcigpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIHNpZGViYXJPcGVuIHsKICAgICAgICAgICAgICAgIENvbG9yLmJsYWNrLm9wYWNpdHkoMC40NSkKICAgICAgICAgICAgICAgICAgICAuaWdub3Jlc1NhZmVBcmVhKCkKICAgICAgICAgICAgICAgICAgICAub25UYXBHZXN0dXJlIHsKICAgICAgICAgICAgICAgICAgICAgICAgd2l0aEFuaW1hdGlvbiguZWFzZUluT3V0KGR1cmF0aW9uOiAwLjI1KSkgeyBzaWRlYmFyT3BlbiA9IGZhbHNlIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBTaWRlYmFyVmlldyh0YWI6ICR0YWIsIGlzT3BlbjogJHNpZGViYXJPcGVuKQogICAgICAgICAgICAgICAgICAgIC5mcmFtZSh3aWR0aDogQ0dGbG9hdChzdGF0ZS5zZXR0aW5ncy5zaWRlYmFyV2lkdGgpKQogICAgICAgICAgICAgICAgICAgIC50cmFuc2l0aW9uKC5tb3ZlKGVkZ2U6IC5sZWFkaW5nKSkKICAgICAgICAgICAgICAgICAgICAuekluZGV4KDEpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLmJhY2tncm91bmQoQ29sb3IuZnhOYXZ5Lmlnbm9yZXNTYWZlQXJlYSgpKQogICAgICAgIC5hbGVydCgi6ZaL44GR44G+44Gb44KT44Gn44GX44GfIiwKICAgICAgICAgICAgICAgaXNQcmVzZW50ZWQ6IEJpbmRpbmcoCiAgICAgICAgICAgICAgICAgICBnZXQ6IHsgc3RhdGUuZXJyb3JNZXNzYWdlICE9IG5pbCB9LAogICAgICAgICAgICAgICAgICAgc2V0OiB7IGlmICEkMCB7IHN0YXRlLmVycm9yTWVzc2FnZSA9IG5pbCB9IH0KICAgICAgICAgICAgICAgKSkgewogICAgICAgICAgICBCdXR0b24oIk9LIikgeyBzdGF0ZS5lcnJvck1lc3NhZ2UgPSBuaWwgfQogICAgICAgIH0gbWVzc2FnZTogewogICAgICAgICAgICBUZXh0KHN0YXRlLmVycm9yTWVzc2FnZSA/PyAiIikKICAgICAgICB9CiAgICB9Cn0KCi8vIE1BUks6IC0g44Oq44Oz44Kv44Gu44Ki44Kk44Kz44Oz77yI5a6f44Ki44Kk44Kz44Oz55S75YOP44CB54Sh44GEL+WkseaVl+aZguOBr+mgreaWh+Wtl++8iQoKc3RydWN0IExpbmtJY29uVmlldzogVmlldyB7CiAgICBsZXQgbGluazogUXVpY2tMaW5rCiAgICB2YXIgc2l6ZTogQ0dGbG9hdCA9IDQ0CgogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICAgICAgR3JvdXAgewogICAgICAgICAgICBpZiAhbGluay5pY29uVVJMLmlzRW1wdHksIGxldCB1cmwgPSBVUkwoc3RyaW5nOiBsaW5rLmljb25VUkwpIHsKICAgICAgICAgICAgICAgIEFzeW5jSW1hZ2UodXJsOiB1cmwpIHsgcGhhc2UgaW4KICAgICAgICAgICAgICAgICAgICBzd2l0Y2ggcGhhc2UgewogICAgICAgICAgICAgICAgICAgIGNhc2UgLnN1Y2Nlc3MobGV0IGltYWdlKToKICAgICAgICAgICAgICAgICAgICAgICAgaW1hZ2UucmVzaXphYmxlKCkuc2NhbGVkVG9GaWxsKCkKICAgICAgICAgICAgICAgICAgICBkZWZhdWx0OgogICAgICAgICAgICAgICAgICAgICAgICBpbml0aWFsSWNvbgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGluaXRpYWxJY29uCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLmZyYW1lKHdpZHRoOiBzaXplLCBoZWlnaHQ6IHNpemUpCiAgICAgICAgLmNsaXBTaGFwZShSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogc2l6ZSAqIDAuMjUpKQogICAgfQoKICAgIHByaXZhdGUgdmFyIGluaXRpYWxJY29uOiBzb21lIFZpZXcgewogICAgICAgIFpTdGFjayB7CiAgICAgICAgICAgIENvbG9yLmZ4QWNjZW50Lm9wYWNpdHkoMC44NSkKICAgICAgICAgICAgVGV4dChTdHJpbmcobGluay5uYW1lLnByZWZpeCgxKSkpCiAgICAgICAgICAgICAgICAuZm9udCguc3lzdGVtKHNpemU6IHNpemUgKiAwLjQ1LCB3ZWlnaHQ6IC5ib2xkKSkKICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLndoaXRlKQogICAgICAgIH0KICAgIH0KfQoKLy8gTUFSSzogLSDjgrXjgqTjg4njg5Djg7wKCnN0cnVjdCBTaWRlYmFyVmlldzogVmlldyB7CiAgICBARW52aXJvbm1lbnRPYmplY3QgdmFyIHN0YXRlOiBBcHBTdGF0ZQogICAgQEJpbmRpbmcgdmFyIHRhYjogTWFpblRhYgogICAgQEJpbmRpbmcgdmFyIGlzT3BlbjogQm9vbAoKICAgIHByaXZhdGUgZnVuYyBnbyhfIHQ6IE1haW5UYWIpIHsKICAgICAgICB0YWIgPSB0CiAgICAgICAgd2l0aEFuaW1hdGlvbiguZWFzZUluT3V0KGR1cmF0aW9uOiAwLjI1KSkgeyBpc09wZW4gPSBmYWxzZSB9CiAgICB9CgogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICAgICAgU2Nyb2xsVmlldyB7CiAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDE0KSB7CiAgICAgICAgICAgIEhTdGFjayB7CiAgICAgICAgICAgICAgICBUZXh0KCJGTE9BVCBYIikKICAgICAgICAgICAgICAgICAgICAuZm9udCgudGl0bGUzKS5ib2xkKCkKICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZENvbG9yKC53aGl0ZSkKICAgICAgICAgICAgICAgIFNwYWNlcigpCiAgICAgICAgICAgICAgICBCdXR0b24gewogICAgICAgICAgICAgICAgICAgIHdpdGhBbmltYXRpb24oLmVhc2VJbk91dChkdXJhdGlvbjogMC4yNSkpIHsgaXNPcGVuID0gZmFsc2UgfQogICAgICAgICAgICAgICAgfSBsYWJlbDogewogICAgICAgICAgICAgICAgICAgIEltYWdlKHN5c3RlbU5hbWU6ICJ4bWFyay5jaXJjbGUuZmlsbCIpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb250KC50aXRsZTMpCiAgICAgICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLmZ4QWNjZW50KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBsZXQgZmF2b3JpdGVzID0gc3RhdGUubGlua3MuZmlsdGVyIHsgJDAuaXNGYXZvcml0ZSB9CiAgICAgICAgICAgIGlmICFmYXZvcml0ZXMuaXNFbXB0eSB7CiAgICAgICAgICAgICAgICBUZXh0KCLjgYrmsJfjgavlhaXjgooiKQogICAgICAgICAgICAgICAgICAgIC5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpCiAgICAgICAgICAgICAgICBGb3JFYWNoKGZhdm9yaXRlcykgeyBsaW5rIGluCiAgICAgICAgICAgICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGUub3BlbihsaW5rKQogICAgICAgICAgICAgICAgICAgICAgICB3aXRoQW5pbWF0aW9uKC5lYXNlSW5PdXQoZHVyYXRpb246IDAuMjUpKSB7IGlzT3BlbiA9IGZhbHNlIH0KICAgICAgICAgICAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICAgICAgICAgIEhTdGFjayhzcGFjaW5nOiAxMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgTGlua0ljb25WaWV3KGxpbms6IGxpbmssIHNpemU6IDM2KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChsaW5rLm5hbWUpLmZvcmVncm91bmRDb2xvcigud2hpdGUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogInN0YXIuZmlsbCIpLmZvcmVncm91bmRDb2xvcigueWVsbG93KS5mb250KC5jYXB0aW9uKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogImNoZXZyb24ucmlnaHQiKS5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoMTApCiAgICAgICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yLmZ4Q2FyZCkKICAgICAgICAgICAgICAgICAgICAgICAgLmNvcm5lclJhZGl1cygxMikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGxldCBvdGhlcnMgPSBzdGF0ZS5saW5rcy5maWx0ZXIgeyAhJDAuaXNGYXZvcml0ZSB9CiAgICAgICAgICAgIGlmICFvdGhlcnMuaXNFbXB0eSB7CiAgICAgICAgICAgICAgICBUZXh0KCLjgqLjg5fjg6oiKQogICAgICAgICAgICAgICAgICAgIC5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpCiAgICAgICAgICAgICAgICBGb3JFYWNoKG90aGVycykgeyBsaW5rIGluCiAgICAgICAgICAgICAgICAgICAgQnV0dG9uIHsKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGUub3BlbihsaW5rKQogICAgICAgICAgICAgICAgICAgICAgICB3aXRoQW5pbWF0aW9uKC5lYXNlSW5PdXQoZHVyYXRpb246IDAuMjUpKSB7IGlzT3BlbiA9IGZhbHNlIH0KICAgICAgICAgICAgICAgICAgICB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICAgICAgICAgIEhTdGFjayhzcGFjaW5nOiAxMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgTGlua0ljb25WaWV3KGxpbms6IGxpbmssIHNpemU6IDM2KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChsaW5rLm5hbWUpLmZvcmVncm91bmRDb2xvcigud2hpdGUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogImNoZXZyb24ucmlnaHQiKS5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoMTApCiAgICAgICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yLmZ4Q2FyZCkKICAgICAgICAgICAgICAgICAgICAgICAgLmNvcm5lclJhZGl1cygxMikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFRleHQoIuODhOODvOODqyIpCiAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZENvbG9yKC5ncmF5KQogICAgICAgICAgICBWU3RhY2soc3BhY2luZzogOCkgewogICAgICAgICAgICAgICAgdG9vbEJ1dHRvbiguaG9tZSkKICAgICAgICAgICAgICAgIGlmIHN0YXRlLnNldHRpbmdzLnNob3dDYWxjdWxhdG9yIHsgdG9vbEJ1dHRvbiguY2FsY3VsYXRvcikgfQogICAgICAgICAgICAgICAgaWYgc3RhdGUuc2V0dGluZ3Muc2hvd01lbW8geyB0b29sQnV0dG9uKC5tZW1vKSB9CiAgICAgICAgICAgICAgICBpZiBzdGF0ZS5zZXR0aW5ncy5zaG93VGltZXIgeyB0b29sQnV0dG9uKC50aW1lcikgfQogICAgICAgICAgICAgICAgaWYgc3RhdGUuc2V0dGluZ3Muc2hvd1NlYXJjaCB7IHRvb2xCdXR0b24oLnNlYXJjaCkgfQogICAgICAgICAgICAgICAgaWYgc3RhdGUuc2V0dGluZ3Muc2hvd0Nsb2NrIHsgdG9vbEJ1dHRvbiguY2xvY2spIH0KICAgICAgICAgICAgICAgIHRvb2xCdXR0b24oLnNldHRpbmdzKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFRleHQoImlPU+eJiOOBr+OCouODl+ODquWGheOCteOCpOODieODkOODvOOBp+OBmSIpCiAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbjIpLmZvcmVncm91bmRDb2xvciguZ3JheSkKICAgICAgICB9CiAgICAgICAgLnBhZGRpbmcoMTYpCiAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHksIGFsaWdubWVudDogLmxlYWRpbmcpCiAgICAgICAgfQogICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yLmZ4UGFuZWwuaWdub3Jlc1NhZmVBcmVhKCkpCiAgICAgICAgLmdlc3R1cmUoCiAgICAgICAgICAgIERyYWdHZXN0dXJlKG1pbmltdW1EaXN0YW5jZTogMTIpCiAgICAgICAgICAgICAgICAub25FbmRlZCB7IHZhbHVlIGluCiAgICAgICAgICAgICAgICAgICAgaWYgdmFsdWUudHJhbnNsYXRpb24ud2lkdGggPCAtNTAgewogICAgICAgICAgICAgICAgICAgICAgICB3aXRoQW5pbWF0aW9uKC5lYXNlSW5PdXQoZHVyYXRpb246IDAuMjUpKSB7IGlzT3BlbiA9IGZhbHNlIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuYyB0b29sQnV0dG9uKF8gdDogTWFpblRhYikgLT4gc29tZSBWaWV3IHsKICAgICAgICBCdXR0b24geyBnbyh0KSB9IGxhYmVsOiB7CiAgICAgICAgICAgIEhTdGFjayB7CiAgICAgICAgICAgICAgICBJbWFnZShzeXN0ZW1OYW1lOiB0Lmljb24pLmZvcmVncm91bmRDb2xvciguZnhBY2NlbnQpCiAgICAgICAgICAgICAgICBUZXh0KHQudGl0bGUpLmZvcmVncm91bmRDb2xvcigud2hpdGUpCiAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5wYWRkaW5nKDEwKQogICAgICAgICAgICAuYmFja2dyb3VuZCh0YWIgPT0gdCA/IENvbG9yLmZ4QWNjZW50Lm9wYWNpdHkoMC4zNSkgOiBDb2xvci5meENhcmQpCiAgICAgICAgICAgIC5jb3JuZXJSYWRpdXMoMTIpCiAgICAgICAgfQogICAgfQp9CgovLyBNQVJLOiAtIOODqeODs+ODgeODo+ODvO+8iOODm+ODvOODoO+8iQoKc3RydWN0IExhdW5jaGVySG9tZVZpZXc6IFZpZXcgewogICAgQEVudmlyb25tZW50T2JqZWN0IHZhciBzdGF0ZTogQXBwU3RhdGUKCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsKICAgICAgICBTY3JvbGxWaWV3IHsKICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDE2KSB7CiAgICAgICAgICAgICAgICBsZXQgZmF2b3JpdGVzID0gc3RhdGUubGlua3MuZmlsdGVyIHsgJDAuaXNGYXZvcml0ZSB9CiAgICAgICAgICAgICAgICBpZiAhZmF2b3JpdGVzLmlzRW1wdHkgewogICAgICAgICAgICAgICAgICAgIHNlY3Rpb25UaXRsZSgi44GK5rCX44Gr5YWl44KKIikKICAgICAgICAgICAgICAgICAgICBGb3JFYWNoKGZhdm9yaXRlcykgeyBsaW5rIGluIGxpbmtSb3cobGluaykgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbGV0IG90aGVycyA9IHN0YXRlLmxpbmtzLmZpbHRlciB7ICEkMC5pc0Zhdm9yaXRlIH0KICAgICAgICAgICAgICAgIGlmICFvdGhlcnMuaXNFbXB0eSB7CiAgICAgICAgICAgICAgICAgICAgc2VjdGlvblRpdGxlKCLjgqLjg5fjg6rjg7vjg6rjg7Pjgq8iKQogICAgICAgICAgICAgICAgICAgIEZvckVhY2gob3RoZXJzKSB7IGxpbmsgaW4gbGlua1JvdyhsaW5rKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBUZXh0KCLjgqLjg5fjg6rjgYzlhaXjgaPjgabjgYTjgarjgYTloLTlkIjjga9XZWLniYjjgYzplovjgY3jgb7jgZnjgILjg6rjg7Pjgq/jga7ov73liqDjg7vkuKbjgbPmm7/jgYjjga/jgIzoqK3lrprjgI3jgYvjgonjgIIiKQogICAgICAgICAgICAgICAgICAgIC5mb250KC5jYXB0aW9uKQogICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoLnRvcCwgNCkKICAgICAgICAgICAgfQogICAgICAgICAgICAucGFkZGluZygxNikKICAgICAgICB9CiAgICAgICAgLmJhY2tncm91bmQoQ29sb3IuZnhOYXZ5KQogICAgfQoKICAgIHByaXZhdGUgZnVuYyBzZWN0aW9uVGl0bGUoXyBzOiBTdHJpbmcpIC0+IHNvbWUgVmlldyB7CiAgICAgICAgVGV4dChzKS5mb250KC5oZWFkbGluZSkuZm9yZWdyb3VuZENvbG9yKC53aGl0ZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgbGlua1JvdyhfIGxpbms6IFF1aWNrTGluaykgLT4gc29tZSBWaWV3IHsKICAgICAgICBCdXR0b24geyBzdGF0ZS5vcGVuKGxpbmspIH0gbGFiZWw6IHsKICAgICAgICAgICAgSFN0YWNrKHNwYWNpbmc6IDEyKSB7CiAgICAgICAgICAgICAgICBMaW5rSWNvblZpZXcobGluazogbGluaywgc2l6ZTogNDgpCiAgICAgICAgICAgICAgICBWU3RhY2soYWxpZ25tZW50OiAubGVhZGluZywgc3BhY2luZzogMikgewogICAgICAgICAgICAgICAgICAgIFRleHQobGluay5uYW1lKS5mb3JlZ3JvdW5kQ29sb3IoLndoaXRlKS5mb250KC5ib2R5LmJvbGQoKSkKICAgICAgICAgICAgICAgICAgICBUZXh0KGxpbmsuc2NoZW1lVVJMLmlzRW1wdHkgPyBsaW5rLndlYlVSTCA6IGxpbmsuc2NoZW1lVVJMKQogICAgICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZENvbG9yKC5ncmF5KS5mb250KC5jYXB0aW9uKQogICAgICAgICAgICAgICAgICAgICAgICAubGluZUxpbWl0KDEpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBTcGFjZXIoKQogICAgICAgICAgICAgICAgSW1hZ2Uoc3lzdGVtTmFtZTogImFycm93LnVwLmZvcndhcmQuYXBwIikuZm9yZWdyb3VuZENvbG9yKC5meEFjY2VudCkKICAgICAgICAgICAgfQogICAgICAgICAgICAucGFkZGluZygxMikKICAgICAgICAgICAgLmJhY2tncm91bmQoQ29sb3IuZnhDYXJkKQogICAgICAgICAgICAuY29ybmVyUmFkaXVzKDE0KQogICAgICAgIH0KICAgIH0KfQo=
+import SwiftUI
+
+enum MainTab: String, CaseIterable {
+    case home, calculator, memo, timer, search, clock, settings
+
+    var title: String {
+        switch self {
+        case .home: return "ランチャー"
+        case .calculator: return "電卓"
+        case .memo: return "メモ"
+        case .timer: return "タイマー"
+        case .search: return "検索"
+        case .clock: return "時計"
+        case .settings: return "設定"
+        }
+    }
+
+    var icon: String {
+        switch self {
+        case .home: return "square.grid.2x2"
+        case .calculator: return "plusminus"
+        case .memo: return "note.text"
+        case .timer: return "timer"
+        case .search: return "magnifyingglass"
+        case .clock: return "clock"
+        case .settings: return "gearshape"
+        }
+    }
+}
+
+extension Color {
+    static let fxNavy = Color(red: 0.03, green: 0.06, blue: 0.13)
+    static let fxPanel = Color(red: 0.06, green: 0.11, blue: 0.22)
+    static let fxCard = Color(red: 0.09, green: 0.16, blue: 0.30)
+    static let fxAccent = Color(red: 0.20, green: 0.52, blue: 1.00)
+}
+
+struct ContentView: View {
+    @EnvironmentObject var state: AppState
+    @State private var sidebarOpen = false
+    @State private var tab: MainTab = .home
+
+    var body: some View {
+        ZStack(alignment: .leading) {
+            NavigationStack {
+                Group {
+                    switch tab {
+                    case .home: LauncherHomeView()
+                    case .calculator: CalculatorView()
+                    case .memo: MemoView()
+                    case .timer: TimerView()
+                    case .search: SearchView()
+                    case .clock: ClockView()
+                    case .settings: SettingsView()
+                    }
+                }
+                .navigationTitle("FLOAT X")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    ToolbarItem(placement: .navigationBarLeading) {
+                        Button {
+                            withAnimation(.easeInOut(duration: 0.25)) { sidebarOpen = true }
+                        } label: {
+                            Image(systemName: "sidebar.leading")
+                        }
+                    }
+                }
+            }
+
+            // 左端スワイプ用の透明ストリップ（アプリ内のみ有効。iOSの仕様上、他アプリの上には出せない）
+            if !sidebarOpen {
+                HStack(spacing: 0) {
+                    Rectangle()
+                        .fill(Color.clear)
+                        .frame(width: 26)
+                        .contentShape(Rectangle())
+                        .gesture(
+                            DragGesture(minimumDistance: 8)
+                                .onEnded { value in
+                                    if value.translation.width > 30 {
+                                        withAnimation(.easeInOut(duration: 0.25)) { sidebarOpen = true }
+                                    }
+                                }
+                        )
+                    Spacer()
+                }
+            }
+
+            if sidebarOpen {
+                Color.black.opacity(0.45)
+                    .ignoresSafeArea()
+                    .onTapGesture {
+                        withAnimation(.easeInOut(duration: 0.25)) { sidebarOpen = false }
+                    }
+                SidebarView(tab: $tab, isOpen: $sidebarOpen)
+                    .frame(width: CGFloat(state.settings.sidebarWidth))
+                    .transition(.move(edge: .leading))
+                    .zIndex(1)
+            }
+        }
+        .background(Color.fxNavy.ignoresSafeArea())
+        .alert("開けませんでした",
+               isPresented: Binding(
+                   get: { state.errorMessage != nil },
+                   set: { if !$0 { state.errorMessage = nil } }
+               )) {
+            Button("OK") { state.errorMessage = nil }
+        } message: {
+            Text(state.errorMessage ?? "")
+        }
+    }
+}
+
+// MARK: - リンクのアイコン（実アイコン画像、無い/失敗時は頭文字）
+
+struct LinkIconView: View {
+    let link: QuickLink
+    var size: CGFloat = 44
+
+    var body: some View {
+        Group {
+            if !link.iconURL.isEmpty, let url = URL(string: link.iconURL) {
+                AsyncImage(url: url) { phase in
+                    switch phase {
+                    case .success(let image):
+                        image.resizable().scaledToFill()
+                    default:
+                        initialIcon
+                    }
+                }
+            } else {
+                initialIcon
+            }
+        }
+        .frame(width: size, height: size)
+        .clipShape(RoundedRectangle(cornerRadius: size * 0.25))
+    }
+
+    private var initialIcon: some View {
+        ZStack {
+            Color.fxAccent.opacity(0.85)
+            Text(String(link.name.prefix(1)))
+                .font(.system(size: size * 0.45, weight: .bold))
+                .foregroundColor(.white)
+        }
+    }
+}
+
+// MARK: - サイドバー
+
+struct SidebarView: View {
+    @EnvironmentObject var state: AppState
+    @Binding var tab: MainTab
+    @Binding var isOpen: Bool
+
+    private func go(_ t: MainTab) {
+        tab = t
+        withAnimation(.easeInOut(duration: 0.25)) { isOpen = false }
+    }
+
+    var body: some View {
+        ScrollView {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack {
+                Text("FLOAT X")
+                    .font(.title3).bold()
+                    .foregroundColor(.white)
+                Spacer()
+                Button {
+                    withAnimation(.easeInOut(duration: 0.25)) { isOpen = false }
+                } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.title3)
+                        .foregroundColor(.fxAccent)
+                }
+            }
+
+            let favorites = state.links.filter { $0.isFavorite }
+            if !favorites.isEmpty {
+                Text("お気に入り")
+                    .font(.caption).foregroundColor(.gray)
+                ForEach(favorites) { link in
+                    Button {
+                        state.open(link)
+                        withAnimation(.easeInOut(duration: 0.25)) { isOpen = false }
+                    } label: {
+                        HStack(spacing: 10) {
+                            LinkIconView(link: link, size: 36)
+                            Text(link.name).foregroundColor(.white)
+                            Spacer()
+                            Image(systemName: "star.fill").foregroundColor(.yellow).font(.caption)
+                            Image(systemName: "chevron.right").foregroundColor(.gray)
+                        }
+                        .padding(10)
+                        .background(Color.fxCard)
+                        .cornerRadius(12)
+                    }
+                }
+            }
+
+            let others = state.links.filter { !$0.isFavorite }
+            if !others.isEmpty {
+                Text("アプリ")
+                    .font(.caption).foregroundColor(.gray)
+                ForEach(others) { link in
+                    Button {
+                        state.open(link)
+                        withAnimation(.easeInOut(duration: 0.25)) { isOpen = false }
+                    } label: {
+                        HStack(spacing: 10) {
+                            LinkIconView(link: link, size: 36)
+                            Text(link.name).foregroundColor(.white)
+                            Spacer()
+                            Image(systemName: "chevron.right").foregroundColor(.gray)
+                        }
+                        .padding(10)
+                        .background(Color.fxCard)
+                        .cornerRadius(12)
+                    }
+                }
+            }
+
+            Text("ツール")
+                .font(.caption).foregroundColor(.gray)
+            VStack(spacing: 8) {
+                toolButton(.home)
+                if state.settings.showCalculator { toolButton(.calculator) }
+                if state.settings.showMemo { toolButton(.memo) }
+                if state.settings.showTimer { toolButton(.timer) }
+                if state.settings.showSearch { toolButton(.search) }
+                if state.settings.showClock { toolButton(.clock) }
+                toolButton(.settings)
+            }
+            Text("iOS版はアプリ内サイドバーです")
+                .font(.caption2).foregroundColor(.gray)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .background(Color.fxPanel.ignoresSafeArea())
+        .gesture(
+            DragGesture(minimumDistance: 12)
+                .onEnded { value in
+                    if value.translation.width < -50 {
+                        withAnimation(.easeInOut(duration: 0.25)) { isOpen = false }
+                    }
+                }
+        )
+    }
+
+    private func toolButton(_ t: MainTab) -> some View {
+        Button { go(t) } label: {
+            HStack {
+                Image(systemName: t.icon).foregroundColor(.fxAccent)
+                Text(t.title).foregroundColor(.white)
+                Spacer()
+            }
+            .padding(10)
+            .background(tab == t ? Color.fxAccent.opacity(0.35) : Color.fxCard)
+            .cornerRadius(12)
+        }
+    }
+}
+
+// MARK: - ランチャー（ホーム）
+
+struct LauncherHomeView: View {
+    @EnvironmentObject var state: AppState
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                let favorites = state.links.filter { $0.isFavorite }
+                if !favorites.isEmpty {
+                    sectionTitle("お気に入り")
+                    ForEach(favorites) { link in linkRow(link) }
+                }
+                let others = state.links.filter { !$0.isFavorite }
+                if !others.isEmpty {
+                    sectionTitle("アプリ・リンク")
+                    ForEach(others) { link in linkRow(link) }
+                }
+                Text("アプリが入っていない場合はWeb版が開きます。リンクの追加・並び替えは「設定」から。")
+                    .font(.caption)
+                    .foregroundColor(.gray)
+                    .padding(.top, 4)
+            }
+            .padding(16)
+        }
+        .background(Color.fxNavy)
+    }
+
+    private func sectionTitle(_ s: String) -> some View {
+        Text(s).font(.headline).foregroundColor(.white)
+    }
+
+    private func linkRow(_ link: QuickLink) -> some View {
+        Button { state.open(link) } label: {
+            HStack(spacing: 12) {
+                LinkIconView(link: link, size: 48)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(link.name).foregroundColor(.white).font(.body.bold())
+                    Text(link.schemeURL.isEmpty ? link.webURL : link.schemeURL)
+                        .foregroundColor(.gray).font(.caption)
+                        .lineLimit(1)
+                }
+                Spacer()
+                Image(systemName: "arrow.up.forward.app").foregroundColor(.fxAccent)
+            }
+            .padding(12)
+            .background(Color.fxCard)
+            .cornerRadius(14)
+        }
+    }
+}
