@@ -1,1 +1,274 @@
-aW1wb3J0IFN3aWZ0VUkKaW1wb3J0IFVJS2l0CgovLyBNQVJLOiAtIOODh+ODvOOCv+WeiwoKc3RydWN0IFF1aWNrTGluazogSWRlbnRpZmlhYmxlLCBDb2RhYmxlLCBFcXVhdGFibGUgewogICAgdmFyIGlkID0gVVVJRCgpCiAgICB2YXIgbmFtZTogU3RyaW5nCiAgICB2YXIgc2NoZW1lVVJMOiBTdHJpbmcgICAvLyDjgqLjg5fjg6rjga5VUkzjgrnjgq3jg7zjg6DvvIjnqbrjgarjgolXZWLjga7jgb/vvIkKICAgIHZhciB3ZWJVUkw6IFN0cmluZyAgICAgIC8vIOODleOCqeODvOODq+ODkOODg+OCr+eUqFdlYiBVUkzvvIjnqbrlj6/vvIkKICAgIHZhciBpc0Zhdm9yaXRlOiBCb29sID0gZmFsc2UKICAgIHZhciBpc1ByZXNldDogQm9vbCA9IGZhbHNlCiAgICB2YXIgaWNvblVSTDogU3RyaW5nID0gIiIgICAvLyBBcHAgU3RvcmXjgqLjg7zjg4jjg6/jg7zjgq9VUkzvvIjnqbrjgarjgonpoK3mloflrZfjga7kuLjjgqLjgqTjgrPjg7PjgpLooajnpLrvvIkKCiAgICBpbml0KGlkOiBVVUlEID0gVVVJRCgpLCBuYW1lOiBTdHJpbmcsIHNjaGVtZVVSTDogU3RyaW5nLCB3ZWJVUkw6IFN0cmluZywKICAgICAgICAgaXNGYXZvcml0ZTogQm9vbCA9IGZhbHNlLCBpc1ByZXNldDogQm9vbCA9IGZhbHNlLCBpY29uVVJMOiBTdHJpbmcgPSAiIikgewogICAgICAgIHNlbGYuaWQgPSBpZAogICAgICAgIHNlbGYubmFtZSA9IG5hbWUKICAgICAgICBzZWxmLnNjaGVtZVVSTCA9IHNjaGVtZVVSTAogICAgICAgIHNlbGYud2ViVVJMID0gd2ViVVJMCiAgICAgICAgc2VsZi5pc0Zhdm9yaXRlID0gaXNGYXZvcml0ZQogICAgICAgIHNlbGYuaXNQcmVzZXQgPSBpc1ByZXNldAogICAgICAgIHNlbGYuaWNvblVSTCA9IGljb25VUkwKICAgIH0KCiAgICAvLyDlvozmlrnkupLmj5vvvJppY29uVVJMIOOCkuaMgeOBn+OBquOBhOaXp+ODkOODvOOCuOODp+ODs+OBruS/neWtmOODh+ODvOOCv+OBp+OCguODh+OCs+ODvOODieOBp+OBjeOCi+OCiOOBhuOBq+OBmeOCiwogICAgcHJpdmF0ZSBlbnVtIENvZGluZ0tleXM6IFN0cmluZywgQ29kaW5nS2V5IHsKICAgICAgICBjYXNlIGlkLCBuYW1lLCBzY2hlbWVVUkwsIHdlYlVSTCwgaXNGYXZvcml0ZSwgaXNQcmVzZXQsIGljb25VUkwKICAgIH0KCiAgICBpbml0KGZyb20gZGVjb2RlcjogRGVjb2RlcikgdGhyb3dzIHsKICAgICAgICBsZXQgYyA9IHRyeSBkZWNvZGVyLmNvbnRhaW5lcihrZXllZEJ5OiBDb2RpbmdLZXlzLnNlbGYpCiAgICAgICAgaWQgPSB0cnkgYy5kZWNvZGVJZlByZXNlbnQoVVVJRC5zZWxmLCBmb3JLZXk6IC5pZCkgPz8gVVVJRCgpCiAgICAgICAgbmFtZSA9IHRyeSBjLmRlY29kZShTdHJpbmcuc2VsZiwgZm9yS2V5OiAubmFtZSkKICAgICAgICBzY2hlbWVVUkwgPSB0cnkgYy5kZWNvZGUoU3RyaW5nLnNlbGYsIGZvcktleTogLnNjaGVtZVVSTCkKICAgICAgICB3ZWJVUkwgPSB0cnkgYy5kZWNvZGUoU3RyaW5nLnNlbGYsIGZvcktleTogLndlYlVSTCkKICAgICAgICBpc0Zhdm9yaXRlID0gdHJ5IGMuZGVjb2RlSWZQcmVzZW50KEJvb2wuc2VsZiwgZm9yS2V5OiAuaXNGYXZvcml0ZSkgPz8gZmFsc2UKICAgICAgICBpc1ByZXNldCA9IHRyeSBjLmRlY29kZUlmUHJlc2VudChCb29sLnNlbGYsIGZvcktleTogLmlzUHJlc2V0KSA/PyBmYWxzZQogICAgICAgIGljb25VUkwgPSB0cnkgYy5kZWNvZGVJZlByZXNlbnQoU3RyaW5nLnNlbGYsIGZvcktleTogLmljb25VUkwpID8/ICIiCiAgICB9CgogICAgZnVuYyBlbmNvZGUodG8gZW5jb2RlcjogRW5jb2RlcikgdGhyb3dzIHsKICAgICAgICB2YXIgYyA9IGVuY29kZXIuY29udGFpbmVyKGtleWVkQnk6IENvZGluZ0tleXMuc2VsZikKICAgICAgICB0cnkgYy5lbmNvZGUoaWQsIGZvcktleTogLmlkKQogICAgICAgIHRyeSBjLmVuY29kZShuYW1lLCBmb3JLZXk6IC5uYW1lKQogICAgICAgIHRyeSBjLmVuY29kZShzY2hlbWVVUkwsIGZvcktleTogLnNjaGVtZVVSTCkKICAgICAgICB0cnkgYy5lbmNvZGUod2ViVVJMLCBmb3JLZXk6IC53ZWJVUkwpCiAgICAgICAgdHJ5IGMuZW5jb2RlKGlzRmF2b3JpdGUsIGZvcktleTogLmlzRmF2b3JpdGUpCiAgICAgICAgdHJ5IGMuZW5jb2RlKGlzUHJlc2V0LCBmb3JLZXk6IC5pc1ByZXNldCkKICAgICAgICB0cnkgYy5lbmNvZGUoaWNvblVSTCwgZm9yS2V5OiAuaWNvblVSTCkKICAgIH0KfQoKLy8gQXBwIFN0b3Jl5qSc57Si77yIaVR1bmVzIFNlYXJjaCBBUEnvvInjga7ntZDmnpwx5Lu2CnN0cnVjdCBTdG9yZUFwcDogSWRlbnRpZmlhYmxlLCBEZWNvZGFibGUgewogICAgdmFyIGlkOiBJbnQgeyB0cmFja0lkIH0KICAgIGxldCB0cmFja0lkOiBJbnQKICAgIGxldCB0cmFja05hbWU6IFN0cmluZwogICAgbGV0IGFydGlzdE5hbWU6IFN0cmluZwogICAgbGV0IGJ1bmRsZUlkOiBTdHJpbmc/CiAgICBsZXQgYXJ0d29ya1VybDEwMDogU3RyaW5nPwogICAgbGV0IGFydHdvcmtVcmw1MTI6IFN0cmluZz8KICAgIGxldCBzZWxsZXJVcmw6IFN0cmluZz8KICAgIGxldCB0cmFja1ZpZXdVcmw6IFN0cmluZz8KfQoKc3RydWN0IE1lbW9JdGVtOiBJZGVudGlmaWFibGUsIENvZGFibGUsIEVxdWF0YWJsZSB7CiAgICB2YXIgaWQgPSBVVUlEKCkKICAgIHZhciB0ZXh0OiBTdHJpbmcKICAgIHZhciBkYXRlOiBEYXRlCn0KCnN0cnVjdCBYU2V0dGluZ3M6IENvZGFibGUsIEVxdWF0YWJsZSB7CiAgICB2YXIgc2lkZWJhcldpZHRoOiBEb3VibGUgPSAzMDAKICAgIHZhciBzaG93Q2FsY3VsYXRvcjogQm9vbCA9IHRydWUKICAgIHZhciBzaG93TWVtbzogQm9vbCA9IHRydWUKICAgIHZhciBzaG93VGltZXI6IEJvb2wgPSB0cnVlCiAgICB2YXIgc2hvd1NlYXJjaDogQm9vbCA9IHRydWUKICAgIHZhciBzaG93Q2xvY2s6IEJvb2wgPSB0cnVlCn0KCi8vIE1BUks6IC0g44Ki44OX44Oq5YWo5L2T44Gu54q25oWL77yIVXNlckRlZmF1bHRz44GrSlNPTuS/neWtmO+8iQoKZmluYWwgY2xhc3MgQXBwU3RhdGU6IE9ic2VydmFibGVPYmplY3QgewogICAgQFB1Ymxpc2hlZCB2YXIgbGlua3M6IFtRdWlja0xpbmtdIHsgZGlkU2V0IHsgc2F2ZUxpbmtzKCkgfSB9CiAgICBAUHVibGlzaGVkIHZhciBtZW1vczogW01lbW9JdGVtXSB7IGRpZFNldCB7IHNhdmVNZW1vcygpIH0gfQogICAgQFB1Ymxpc2hlZCB2YXIgc2V0dGluZ3M6IFhTZXR0aW5ncyB7IGRpZFNldCB7IHNhdmVTZXR0aW5ncygpIH0gfQogICAgQFB1Ymxpc2hlZCB2YXIgZXJyb3JNZXNzYWdlOiBTdHJpbmc/CgogICAgcHJpdmF0ZSBsZXQgdWQgPSBVc2VyRGVmYXVsdHMuc3RhbmRhcmQKICAgIHByaXZhdGUgbGV0IGxpbmtzS2V5ID0gImZsb2F0eC5saW5rcy52MSIKICAgIHByaXZhdGUgbGV0IG1lbW9zS2V5ID0gImZsb2F0eC5tZW1vcy52MSIKICAgIHByaXZhdGUgbGV0IHNldHRpbmdzS2V5ID0gImZsb2F0eC5zZXR0aW5ncy52MSIKCiAgICBpbml0KCkgewogICAgICAgIGlmIGxldCBkYXRhID0gdWQuZGF0YShmb3JLZXk6IGxpbmtzS2V5KSwKICAgICAgICAgICBsZXQgZGVjb2RlZCA9IHRyeT8gSlNPTkRlY29kZXIoKS5kZWNvZGUoW1F1aWNrTGlua10uc2VsZiwgZnJvbTogZGF0YSkgewogICAgICAgICAgICBsaW5rcyA9IGRlY29kZWQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBsaW5rcyA9IEFwcFN0YXRlLmRlZmF1bHRMaW5rcygpCiAgICAgICAgfQogICAgICAgIGlmIGxldCBkYXRhID0gdWQuZGF0YShmb3JLZXk6IG1lbW9zS2V5KSwKICAgICAgICAgICBsZXQgZGVjb2RlZCA9IHRyeT8gSlNPTkRlY29kZXIoKS5kZWNvZGUoW01lbW9JdGVtXS5zZWxmLCBmcm9tOiBkYXRhKSB7CiAgICAgICAgICAgIG1lbW9zID0gZGVjb2RlZAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG1lbW9zID0gW10KICAgICAgICB9CiAgICAgICAgaWYgbGV0IGRhdGEgPSB1ZC5kYXRhKGZvcktleTogc2V0dGluZ3NLZXkpLAogICAgICAgICAgIGxldCBkZWNvZGVkID0gdHJ5PyBKU09ORGVjb2RlcigpLmRlY29kZShYU2V0dGluZ3Muc2VsZiwgZnJvbTogZGF0YSkgewogICAgICAgICAgICBzZXR0aW5ncyA9IGRlY29kZWQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzZXR0aW5ncyA9IFhTZXR0aW5ncygpCiAgICAgICAgfQogICAgfQoKICAgIC8vIOOCouOCpOOCs+ODs1VSTOOBryBpVHVuZXMgTG9va3VwIEFQSe+8iGNvdW50cnk9SlDvvInjga4gYXJ0d29ya1VybDUxMiDjgpLlrp/lj5blvpfjgZfjgZ/jgoLjga7vvIgyMDI2LTEyLTEx5Y+W5b6X77yJCiAgICBzdGF0aWMgZnVuYyBkZWZhdWx0TGlua3MoKSAtPiBbUXVpY2tMaW5rXSB7CiAgICAgICAgWwogICAgICAgICAgICBRdWlja0xpbmsobmFtZTogIkxJTkUiLCBzY2hlbWVVUkw6ICJsaW5lOi8vIiwgd2ViVVJMOiAiaHR0cHM6Ly9saW5lLm1lIiwgaXNGYXZvcml0ZTogdHJ1ZSwgaXNQcmVzZXQ6IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICBpY29uVVJMOiAiaHR0cHM6Ly9pczEtc3NsLm16c3RhdGljLmNvbS9pbWFnZS90aHVtYi9QdXJwbGUyMTEvdjQvN2UvZmUvMmMvN2VmZTJjOWQtODQxZS05ZTYzLTQ5ZTUtYjM0NTY2MGEzOTdmL2Jhc2ljX2RlZmF1bHQtMC0wLTF4X1UwMDdlcGFkLTAtNi0wLTAtc1JHQi0wLTg1LTIyMC5wbmcvNTEyeDUxMmJiLmpwZyIpLAogICAgICAgICAgICBRdWlja0xpbmsobmFtZTogIlgiLCBzY2hlbWVVUkw6ICJ0d2l0dGVyOi8vIiwgd2ViVVJMOiAiaHR0cHM6Ly94LmNvbSIsIGlzRmF2b3JpdGU6IHRydWUsIGlzUHJlc2V0OiB0cnVlLAogICAgICAgICAgICAgICAgICAgICAgaWNvblVSTDogImh0dHBzOi8vaXMxLXNzbC5tenN0YXRpYy5jb20vaW1hZ2UvdGh1bWIvUHVycGxlMjExL3Y0LzBkLzFlL2NhLzBkMWVjYTBlLWZkOTgtYmQ2Ni1kYzY5LTdhODFkODVlODI5ZC9Qcm9kdWN0aW9uQXBwSWNvbi0wLTAtMXhfVTAwN2VtYXJrZXRpbmctMC04LTAtMC0wLTg1LTIyMC5wbmcvNTEyeDUxMmJiLmpwZyIpLAogICAgICAgICAgICBRdWlja0xpbmsobmFtZTogIkluc3RhZ3JhbSIsIHNjaGVtZVVSTDogImluc3RhZ3JhbTovLyIsIHdlYlVSTDogImh0dHBzOi8vd3d3Lmluc3RhZ3JhbS5jb20iLCBpc1ByZXNldDogdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgIGljb25VUkw6ICJodHRwczovL2lzMS1zc2wubXpzdGF0aWMuY29tL2ltYWdlL3RodW1iL1B1cnBsZTIxMS92NC83NC9lMi9jMi83NGUyYzIyNS03MmY2LTdmMDMtODM0OC03MTcwODA5YzNlODgvUHJvZC0wLTAtMXhfVTAwN2VwYWQtMC0wLTAtMS0wLTAtc1JHQi04NS0yMjAucG5nLzUxMng1MTJiYi5qcGciKSwKICAgICAgICAgICAgUXVpY2tMaW5rKG5hbWU6ICJZb3VUdWJlIiwgc2NoZW1lVVJMOiAieW91dHViZTovLyIsIHdlYlVSTDogImh0dHBzOi8vd3d3LnlvdXR1YmUuY29tIiwgaXNQcmVzZXQ6IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICBpY29uVVJMOiAiaHR0cHM6Ly9pczEtc3NsLm16c3RhdGljLmNvbS9pbWFnZS90aHVtYi9QdXJwbGUyMTEvdjQvNmMvNGIvMDMvNmM0YjAzYTUtZTVlZC1iYzc0LWU3MWYtZTlmMmJiM2VjOTdiL2xvZ29feW91dHViZV8yMDI0X3E0X2NvbG9yLTAtMC0xeF9VMDA3ZW1hcmtldGluZy0wLTAtMC03LTAtMC0wLTg1LTIyMC5wbmcvNTEyeDUxMmJiLmpwZyIpLAogICAgICAgICAgICBRdWlja0xpbmsobmFtZTogIkdvb2dsZSDjg57jg4Pjg5ciLCBzY2hlbWVVUkw6ICJjb21nb29nbGVtYXBzOi8vIiwgd2ViVVJMOiAiaHR0cHM6Ly9tYXBzLmdvb2dsZS5jb20iLCBpc1ByZXNldDogdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgIGljb25VUkw6ICJodHRwczovL2lzMS1zc2wubXpzdGF0aWMuY29tL2ltYWdlL3RodW1iL1B1cnBsZTIxMS92NC8yMS84Zi9kMS8yMThmZDE0NC03N2M5LWIyNmQtZmUyNC01YmMxNzI5MDljNjUvbWFwc18yMDI1LTAtMC0xeF9VMDA3ZXBhZC0wLTAtMC0xLTAtMC1zUkdCLTAtMC04NS0yMjAucG5nLzUxMng1MTJiYi5qcGciKSwKICAgICAgICAgICAgUXVpY2tMaW5rKG5hbWU6ICJHb29nbGXvvIhXZWLvvIkiLCBzY2hlbWVVUkw6ICIiLCB3ZWJVUkw6ICJodHRwczovL3d3dy5nb29nbGUuY29tIiwgaXNQcmVzZXQ6IHRydWUpLAogICAgICAgIF0KICAgIH0KCiAgICAvLyBidW5kbGVJZCDihpIg5pei55+l44GuVVJM44K544Kt44O844Og5a++5b+c6KGo77yIQXBwIFN0b3Jl5qSc57Si44GL44KJ6L+95Yqg44GZ44KL44Go44GN44Gr5byV44GP77yJCiAgICBzdGF0aWMgbGV0IGtub3duU2NoZW1lczogW1N0cmluZzogU3RyaW5nXSA9IFsKICAgICAgICAianAubmF2ZXIubGluZSI6ICJsaW5lOi8vIiwKICAgICAgICAiY29tLmF0ZWJpdHMuVHdlZXRpZTIiOiAidHdpdHRlcjovLyIsCiAgICAgICAgImNvbS5idXJibi5pbnN0YWdyYW0iOiAiaW5zdGFncmFtOi8vIiwKICAgICAgICAiY29tLmdvb2dsZS5pb3MueW91dHViZSI6ICJ5b3V0dWJlOi8vIiwKICAgICAgICAiY29tLmdvb2dsZS5NYXBzIjogImNvbWdvb2dsZW1hcHM6Ly8iLAogICAgXQoKICAgIC8vIE1BUks6IC0g44Oq44Oz44Kv6LW35YuV77yI44K544Kt44O844Og4oaS44OA44Oh44Gq44KJV2Vi4oaS44OA44Oh44Gq44KJ44Ko44Op44O86KGo56S677yJCgogICAgZnVuYyBvcGVuKF8gbGluazogUXVpY2tMaW5rKSB7CiAgICAgICAgLy8g44K544Kt44O844Og44KS55u05o6l6ZaL44GE44Gm44G/44KL77yISW5mby5wbGlzdOOBq+Wuo+iogOOBl+OBpuOBhOOBquOBhOOCq+OCueOCv+ODoOOCueOCreODvOODoOOBp+OCgumWi+OBkeOCi+WgtOWQiOOBjOOBguOCi+OBn+OCgeOAgQogICAgICAgIC8vIGNhbk9wZW5VUkzjgafploDliY3miZXjgYTjgZvjgZrjgIHlpLHmlZfjgZfjgZ/jgolXZWLihpLjgqjjg6njg7zooajnpLrjga7poIbjgavjg5Xjgqnjg7zjg6vjg5Djg4Pjgq/jgZnjgovvvIkKICAgICAgICBpZiAhbGluay5zY2hlbWVVUkwuaXNFbXB0eSwgbGV0IHVybCA9IFVSTChzdHJpbmc6IGxpbmsuc2NoZW1lVVJMKSB7CiAgICAgICAgICAgIFVJQXBwbGljYXRpb24uc2hhcmVkLm9wZW4odXJsLCBvcHRpb25zOiBbOl0pIHsgW3dlYWsgc2VsZl0gc3VjY2VzcyBpbgogICAgICAgICAgICAgICAgaWYgIXN1Y2Nlc3MgeyBzZWxmPy5vcGVuV2ViRmFsbGJhY2soZm9yOiBsaW5rKSB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIG9wZW5XZWJGYWxsYmFjayhmb3I6IGxpbmspCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIG9wZW5XZWJGYWxsYmFjayhmb3IgbGluazogUXVpY2tMaW5rKSB7CiAgICAgICAgaWYgIWxpbmsud2ViVVJMLmlzRW1wdHksIGxldCB1cmwgPSBVUkwoc3RyaW5nOiBsaW5rLndlYlVSTCkgewogICAgICAgICAgICBVSUFwcGxpY2F0aW9uLnNoYXJlZC5vcGVuKHVybCwgb3B0aW9uczogWzpdKSB7IFt3ZWFrIHNlbGZdIHN1Y2Nlc3MgaW4KICAgICAgICAgICAgICAgIGlmICFzdWNjZXNzIHsKICAgICAgICAgICAgICAgICAgICBzZWxmPy5lcnJvck1lc3NhZ2UgPSAi44CMXChsaW5rLm5hbWUp44CN44KS6ZaL44GR44G+44Gb44KT44Gn44GX44Gf44CC44Ki44OX44Oq44GM5YWl44Gj44Gm44GE44Gq44GE44GL44CB44Oq44Oz44Kv44GM5q2j44GX44GP44GC44KK44G+44Gb44KT44CCIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBlcnJvck1lc3NhZ2UgPSAi44CMXChsaW5rLm5hbWUp44CN44KS6ZaL44GR44G+44Gb44KT44Gn44GX44Gf44CC44Ki44OX44Oq44GM5YWl44Gj44Gm44GE44Gq44GE44GL44CB44Oq44Oz44Kv44GM5q2j44GX44GP44GC44KK44G+44Gb44KT44CCIgogICAgfQoKICAgIGZ1bmMgb3BlbldlYihfIHVybFN0cmluZzogU3RyaW5nKSB7CiAgICAgICAgaWYgbGV0IHVybCA9IFVSTChzdHJpbmc6IHVybFN0cmluZykgewogICAgICAgICAgICBVSUFwcGxpY2F0aW9uLnNoYXJlZC5vcGVuKHVybCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBlcnJvck1lc3NhZ2UgPSAiVVJM44GM5q2j44GX44GP44GC44KK44G+44Gb44KT44CCIgogICAgICAgIH0KICAgIH0KCiAgICAvLyBNQVJLOiAtIOODquODs+OCr+euoeeQhu+8iOiHquWLleS4puOBs+abv+OBiOOBr+OBl+OBquOBhOOAguaJi+WLleOBruOBv++8iQoKICAgIGZ1bmMgYWRkTGluayhuYW1lOiBTdHJpbmcsIHNjaGVtZVVSTDogU3RyaW5nLCB3ZWJVUkw6IFN0cmluZywgaWNvblVSTDogU3RyaW5nID0gIiIpIHsKICAgICAgICBsaW5rcy5hcHBlbmQoUXVpY2tMaW5rKG5hbWU6IG5hbWUsIHNjaGVtZVVSTDogc2NoZW1lVVJMLCB3ZWJVUkw6IHdlYlVSTCwgaWNvblVSTDogaWNvblVSTCkpCiAgICB9CgogICAgLy8gTUFSSzogLSBBcHAgU3RvcmXmpJzntKLvvIhpVHVuZXMgU2VhcmNoIEFQSeODu+OCreODvOS4jeimge+8iQoKICAgIHByaXZhdGUgc3RydWN0IFN0b3JlU2VhcmNoUmVzcG9uc2U6IERlY29kYWJsZSB7CiAgICAgICAgbGV0IHJlc3VsdHM6IFtTdG9yZUFwcF0KICAgIH0KCiAgICBmdW5jIHNlYXJjaFN0b3JlQXBwcyh0ZXJtOiBTdHJpbmcsIGNvbXBsZXRpb246IEBlc2NhcGluZyAoW1N0b3JlQXBwXSkgLT4gVm9pZCkgewogICAgICAgIGxldCB0cmltbWVkID0gdGVybS50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlcykKICAgICAgICBndWFyZCAhdHJpbW1lZC5pc0VtcHR5LAogICAgICAgICAgICAgIGxldCBlbmNvZGVkID0gdHJpbW1lZC5hZGRpbmdQZXJjZW50RW5jb2Rpbmcod2l0aEFsbG93ZWRDaGFyYWN0ZXJzOiAudXJsUXVlcnlBbGxvd2VkKSwKICAgICAgICAgICAgICBsZXQgdXJsID0gVVJMKHN0cmluZzogImh0dHBzOi8vaXR1bmVzLmFwcGxlLmNvbS9zZWFyY2g/dGVybT1cKGVuY29kZWQpJmNvdW50cnk9SlAmZW50aXR5PXNvZnR3YXJlJmxpbWl0PTIwIikKICAgICAgICBlbHNlIHsgY29tcGxldGlvbihbXSk7IHJldHVybiB9CiAgICAgICAgVVJMU2Vzc2lvbi5zaGFyZWQuZGF0YVRhc2sod2l0aDogdXJsKSB7IGRhdGEsIF8sIF8gaW4KICAgICAgICAgICAgdmFyIGFwcHM6IFtTdG9yZUFwcF0gPSBbXQogICAgICAgICAgICBpZiBsZXQgZGF0YSA9IGRhdGEsCiAgICAgICAgICAgICAgIGxldCBkZWNvZGVkID0gdHJ5PyBKU09ORGVjb2RlcigpLmRlY29kZShTdG9yZVNlYXJjaFJlc3BvbnNlLnNlbGYsIGZyb206IGRhdGEpIHsKICAgICAgICAgICAgICAgIGFwcHMgPSBkZWNvZGVkLnJlc3VsdHMKICAgICAgICAgICAgfQogICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMgeyBjb21wbGV0aW9uKGFwcHMpIH0KICAgICAgICB9LnJlc3VtZSgpCiAgICB9CgogICAgLy8gQXBwIFN0b3Jl5qSc57Si57WQ5p6c44KS44Op44Oz44OB44Oj44O844Gr6L+95Yqg44CC44GZ44Gn44Gr5ZCM44GY44Ki44OX44Oq44GM44GC44KM44Gw6L+95Yqg44Gb44GaIGZhbHNlIOOCkui/lOOBmQogICAgQGRpc2NhcmRhYmxlUmVzdWx0CiAgICBmdW5jIGFkZFN0b3JlQXBwKF8gYXBwOiBTdG9yZUFwcCkgLT4gQm9vbCB7CiAgICAgICAgbGV0IHNjaGVtZSA9IGFwcC5idW5kbGVJZC5mbGF0TWFwIHsgQXBwU3RhdGUua25vd25TY2hlbWVzWyQwXSB9ID8/ICIiCiAgICAgICAgbGV0IHdlYjogU3RyaW5nCiAgICAgICAgaWYgbGV0IHNlbGxlciA9IGFwcC5zZWxsZXJVcmwsICFzZWxsZXIuaXNFbXB0eSB7CiAgICAgICAgICAgIHdlYiA9IHNlbGxlcgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHdlYiA9IGFwcC50cmFja1ZpZXdVcmwgPz8gIiIKICAgICAgICB9CiAgICAgICAgaWYgbGlua3MuY29udGFpbnMod2hlcmU6IHsgJDAubmFtZSA9PSBhcHAudHJhY2tOYW1lICYmICQwLndlYlVSTCA9PSB3ZWIgJiYgIXdlYi5pc0VtcHR5IH0pIHsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIGxpbmtzLmFwcGVuZChRdWlja0xpbmsobmFtZTogYXBwLnRyYWNrTmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNjaGVtZVVSTDogc2NoZW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd2ViVVJMOiB3ZWIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpY29uVVJMOiBhcHAuYXJ0d29ya1VybDUxMiA/PyBhcHAuYXJ0d29ya1VybDEwMCA/PyAiIikpCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBmdW5jIGRlbGV0ZUxpbmsoYXQgaW5kZXg6IEludCkgewogICAgICAgIGd1YXJkIGxpbmtzLmluZGljZXMuY29udGFpbnMoaW5kZXgpIGVsc2UgeyByZXR1cm4gfQogICAgICAgIGxpbmtzLnJlbW92ZShhdDogaW5kZXgpCiAgICB9CgogICAgZnVuYyBtb3ZlTGlua1VwKF8gaW5kZXg6IEludCkgewogICAgICAgIGd1YXJkIGluZGV4ID4gMCwgbGlua3MuaW5kaWNlcy5jb250YWlucyhpbmRleCkgZWxzZSB7IHJldHVybiB9CiAgICAgICAgbGlua3Muc3dhcEF0KGluZGV4LCBpbmRleCAtIDEpCiAgICB9CgogICAgZnVuYyBtb3ZlTGlua0Rvd24oXyBpbmRleDogSW50KSB7CiAgICAgICAgZ3VhcmQgaW5kZXggPj0gMCwgaW5kZXggPCBsaW5rcy5jb3VudCAtIDEgZWxzZSB7IHJldHVybiB9CiAgICAgICAgbGlua3Muc3dhcEF0KGluZGV4LCBpbmRleCArIDEpCiAgICB9CgogICAgZnVuYyB0b2dnbGVGYXZvcml0ZShfIGluZGV4OiBJbnQpIHsKICAgICAgICBndWFyZCBsaW5rcy5pbmRpY2VzLmNvbnRhaW5zKGluZGV4KSBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBsaW5rc1tpbmRleF0uaXNGYXZvcml0ZS50b2dnbGUoKQogICAgfQoKICAgIC8vIE1BUks6IC0g44Oh44OiCgogICAgZnVuYyBhZGRNZW1vKF8gdGV4dDogU3RyaW5nKSB7CiAgICAgICAgbGV0IHQgPSB0ZXh0LnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzQW5kTmV3bGluZXMpCiAgICAgICAgZ3VhcmQgIXQuaXNFbXB0eSBlbHNlIHsgcmV0dXJuIH0KICAgICAgICBtZW1vcy5pbnNlcnQoTWVtb0l0ZW0odGV4dDogdCwgZGF0ZTogRGF0ZSgpKSwgYXQ6IDApCiAgICB9CgogICAgZnVuYyBkZWxldGVNZW1vKGF0IG9mZnNldHM6IEluZGV4U2V0KSB7CiAgICAgICAgbWVtb3MucmVtb3ZlKGF0T2Zmc2V0czogb2Zmc2V0cykKICAgIH0KCiAgICAvLyBNQVJLOiAtIOWIneacn+WMlu+8iOODquODs+OCr+OBqOioreWumuOCkuWIneacn+eKtuaFi+OBq+aIu+OBmeOAguODoeODouOBr+aui+OBme+8iQoKICAgIGZ1bmMgcmVzZXRMaW5rc0FuZFNldHRpbmdzKCkgewogICAgICAgIGxpbmtzID0gQXBwU3RhdGUuZGVmYXVsdExpbmtzKCkKICAgICAgICBzZXR0aW5ncyA9IFhTZXR0aW5ncygpCiAgICB9CgogICAgLy8gTUFSSzogLSDkv53lrZgKCiAgICBwcml2YXRlIGZ1bmMgc2F2ZUxpbmtzKCkgewogICAgICAgIGlmIGxldCBkYXRhID0gdHJ5PyBKU09ORW5jb2RlcigpLmVuY29kZShsaW5rcykgeyB1ZC5zZXQoZGF0YSwgZm9yS2V5OiBsaW5rc0tleSkgfQogICAgfQogICAgcHJpdmF0ZSBmdW5jIHNhdmVNZW1vcygpIHsKICAgICAgICBpZiBsZXQgZGF0YSA9IHRyeT8gSlNPTkVuY29kZXIoKS5lbmNvZGUobWVtb3MpIHsgdWQuc2V0KGRhdGEsIGZvcktleTogbWVtb3NLZXkpIH0KICAgIH0KICAgIHByaXZhdGUgZnVuYyBzYXZlU2V0dGluZ3MoKSB7CiAgICAgICAgaWYgbGV0IGRhdGEgPSB0cnk/IEpTT05FbmNvZGVyKCkuZW5jb2RlKHNldHRpbmdzKSB7IHVkLnNldChkYXRhLCBmb3JLZXk6IHNldHRpbmdzS2V5KSB9CiAgICB9Cn0K
+import SwiftUI
+import UIKit
+
+// MARK: - データ型
+
+struct QuickLink: Identifiable, Codable, Equatable {
+    var id = UUID()
+    var name: String
+    var schemeURL: String   // アプリのURLスキーム（空ならWebのみ）
+    var webURL: String      // フォールバック用Web URL（空可）
+    var isFavorite: Bool = false
+    var isPreset: Bool = false
+    var iconURL: String = ""   // App StoreアートワークURL（空なら頭文字の丸アイコンを表示）
+
+    init(id: UUID = UUID(), name: String, schemeURL: String, webURL: String,
+         isFavorite: Bool = false, isPreset: Bool = false, iconURL: String = "") {
+        self.id = id
+        self.name = name
+        self.schemeURL = schemeURL
+        self.webURL = webURL
+        self.isFavorite = isFavorite
+        self.isPreset = isPreset
+        self.iconURL = iconURL
+    }
+
+    // 後方互換：iconURL を持たない旧バージョンの保存データでもデコードできるようにする
+    private enum CodingKeys: String, CodingKey {
+        case id, name, schemeURL, webURL, isFavorite, isPreset, iconURL
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decodeIfPresent(UUID.self, forKey: .id) ?? UUID()
+        name = try c.decode(String.self, forKey: .name)
+        schemeURL = try c.decode(String.self, forKey: .schemeURL)
+        webURL = try c.decode(String.self, forKey: .webURL)
+        isFavorite = try c.decodeIfPresent(Bool.self, forKey: .isFavorite) ?? false
+        isPreset = try c.decodeIfPresent(Bool.self, forKey: .isPreset) ?? false
+        iconURL = try c.decodeIfPresent(String.self, forKey: .iconURL) ?? ""
+    }
+
+    func encode(to encoder: Encoder) throws {
+        var c = encoder.container(keyedBy: CodingKeys.self)
+        try c.encode(id, forKey: .id)
+        try c.encode(name, forKey: .name)
+        try c.encode(schemeURL, forKey: .schemeURL)
+        try c.encode(webURL, forKey: .webURL)
+        try c.encode(isFavorite, forKey: .isFavorite)
+        try c.encode(isPreset, forKey: .isPreset)
+        try c.encode(iconURL, forKey: .iconURL)
+    }
+}
+
+// App Store検索（iTunes Search API）の結果1件
+struct StoreApp: Identifiable, Decodable {
+    var id: Int { trackId }
+    let trackId: Int
+    let trackName: String
+    let artistName: String
+    let bundleId: String?
+    let artworkUrl100: String?
+    let artworkUrl512: String?
+    let sellerUrl: String?
+    let trackViewUrl: String?
+}
+
+struct MemoItem: Identifiable, Codable, Equatable {
+    var id = UUID()
+    var text: String
+    var date: Date
+}
+
+struct XSettings: Codable, Equatable {
+    var sidebarWidth: Double = 300
+    var showCalculator: Bool = true
+    var showMemo: Bool = true
+    var showTimer: Bool = true
+    var showSearch: Bool = true
+    var showClock: Bool = true
+}
+
+// MARK: - アプリ全体の状態（UserDefaultsにJSON保存）
+
+final class AppState: ObservableObject {
+    @Published var links: [QuickLink] { didSet { saveLinks() } }
+    @Published var memos: [MemoItem] { didSet { saveMemos() } }
+    @Published var settings: XSettings { didSet { saveSettings() } }
+    @Published var errorMessage: String?
+
+    private let ud = UserDefaults.standard
+    private let linksKey = "floatx.links.v1"
+    private let memosKey = "floatx.memos.v1"
+    private let settingsKey = "floatx.settings.v1"
+
+    init() {
+        if let data = ud.data(forKey: linksKey),
+           let decoded = try? JSONDecoder().decode([QuickLink].self, from: data) {
+            links = decoded
+        } else {
+            links = AppState.defaultLinks()
+        }
+        if let data = ud.data(forKey: memosKey),
+           let decoded = try? JSONDecoder().decode([MemoItem].self, from: data) {
+            memos = decoded
+        } else {
+            memos = []
+        }
+        if let data = ud.data(forKey: settingsKey),
+           let decoded = try? JSONDecoder().decode(XSettings.self, from: data) {
+            settings = decoded
+        } else {
+            settings = XSettings()
+        }
+    }
+
+    // アイコンURLは iTunes Lookup API（country=JP）の artworkUrl512 を実取得したもの（2026-12-11取得）
+    static func defaultLinks() -> [QuickLink] {
+        [
+            QuickLink(name: "LINE", schemeURL: "line://", webURL: "https://line.me", isFavorite: true, isPreset: true,
+                      iconURL: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/fe/2c/7efe2c9d-841e-9e63-49e5-b345660a397f/basic_default-0-0-1x_U007epad-0-6-0-0-sRGB-0-85-220.png/512x512bb.jpg"),
+            QuickLink(name: "X", schemeURL: "twitter://", webURL: "https://x.com", isFavorite: true, isPreset: true,
+                      iconURL: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/1e/ca/0d1eca0e-fd98-bd66-dc69-7a81d85e829d/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"),
+            QuickLink(name: "Instagram", schemeURL: "instagram://", webURL: "https://www.instagram.com", isPreset: true,
+                      iconURL: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"),
+            QuickLink(name: "YouTube", schemeURL: "youtube://", webURL: "https://www.youtube.com", isPreset: true,
+                      iconURL: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"),
+            QuickLink(name: "Google マップ", schemeURL: "comgooglemaps://", webURL: "https://maps.google.com", isPreset: true,
+                      iconURL: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"),
+            QuickLink(name: "Google（Web）", schemeURL: "", webURL: "https://www.google.com", isPreset: true),
+        ]
+    }
+
+    // bundleId → 既知のURLスキーム対応表（App Store検索から追加するときに引く）
+    static let knownSchemes: [String: String] = [
+        "jp.naver.line": "line://",
+        "com.atebits.Tweetie2": "twitter://",
+        "com.burbn.instagram": "instagram://",
+        "com.google.ios.youtube": "youtube://",
+        "com.google.Maps": "comgooglemaps://",
+    ]
+
+    // MARK: - リンク起動（スキーム→ダメならWeb→ダメならエラー表示）
+
+    func open(_ link: QuickLink) {
+        // スキームを直接開いてみる（Info.plistに宣言していないカスタムスキームでも開ける場合があるため、
+        // canOpenURLで門前払いせず、失敗したらWeb→エラー表示の順にフォールバックする）
+        if !link.schemeURL.isEmpty, let url = URL(string: link.schemeURL) {
+            UIApplication.shared.open(url, options: [:]) { [weak self] success in
+                if !success { self?.openWebFallback(for: link) }
+            }
+            return
+        }
+        openWebFallback(for: link)
+    }
+
+    private func openWebFallback(for link: QuickLink) {
+        if !link.webURL.isEmpty, let url = URL(string: link.webURL) {
+            UIApplication.shared.open(url, options: [:]) { [weak self] success in
+                if !success {
+                    self?.errorMessage = "「\(link.name)」を開けませんでした。アプリが入っていないか、リンクが正しくありません。"
+                }
+            }
+            return
+        }
+        errorMessage = "「\(link.name)」を開けませんでした。アプリが入っていないか、リンクが正しくありません。"
+    }
+
+    func openWeb(_ urlString: String) {
+        if let url = URL(string: urlString) {
+            UIApplication.shared.open(url)
+        } else {
+            errorMessage = "URLが正しくありません。"
+        }
+    }
+
+    // MARK: - リンク管理（自動並び替えはしない。手動のみ）
+
+    func addLink(name: String, schemeURL: String, webURL: String, iconURL: String = "") {
+        links.append(QuickLink(name: name, schemeURL: schemeURL, webURL: webURL, iconURL: iconURL))
+    }
+
+    // MARK: - App Store検索（iTunes Search API・キー不要）
+
+    private struct StoreSearchResponse: Decodable {
+        let results: [StoreApp]
+    }
+
+    func searchStoreApps(term: String, completion: @escaping ([StoreApp]) -> Void) {
+        let trimmed = term.trimmingCharacters(in: .whitespaces)
+        guard !trimmed.isEmpty,
+              let encoded = trimmed.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed),
+              let url = URL(string: "https://itunes.apple.com/search?term=\(encoded)&country=JP&entity=software&limit=20")
+        else { completion([]); return }
+        URLSession.shared.dataTask(with: url) { data, _, _ in
+            var apps: [StoreApp] = []
+            if let data = data,
+               let decoded = try? JSONDecoder().decode(StoreSearchResponse.self, from: data) {
+                apps = decoded.results
+            }
+            DispatchQueue.main.async { completion(apps) }
+        }.resume()
+    }
+
+    // App Store検索結果をランチャーに追加。すでに同じアプリがあれば追加せず false を返す
+    @discardableResult
+    func addStoreApp(_ app: StoreApp) -> Bool {
+        let scheme = app.bundleId.flatMap { AppState.knownSchemes[$0] } ?? ""
+        let web: String
+        if let seller = app.sellerUrl, !seller.isEmpty {
+            web = seller
+        } else {
+            web = app.trackViewUrl ?? ""
+        }
+        if links.contains(where: { $0.name == app.trackName && $0.webURL == web && !web.isEmpty }) {
+            return false
+        }
+        links.append(QuickLink(name: app.trackName,
+                               schemeURL: scheme,
+                               webURL: web,
+                               iconURL: app.artworkUrl512 ?? app.artworkUrl100 ?? ""))
+        return true
+    }
+
+    func deleteLink(at index: Int) {
+        guard links.indices.contains(index) else { return }
+        links.remove(at: index)
+    }
+
+    func moveLinkUp(_ index: Int) {
+        guard index > 0, links.indices.contains(index) else { return }
+        links.swapAt(index, index - 1)
+    }
+
+    func moveLinkDown(_ index: Int) {
+        guard index >= 0, index < links.count - 1 else { return }
+        links.swapAt(index, index + 1)
+    }
+
+    func toggleFavorite(_ index: Int) {
+        guard links.indices.contains(index) else { return }
+        links[index].isFavorite.toggle()
+    }
+
+    // MARK: - メモ
+
+    func addMemo(_ text: String) {
+        let t = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !t.isEmpty else { return }
+        memos.insert(MemoItem(text: t, date: Date()), at: 0)
+    }
+
+    func deleteMemo(at offsets: IndexSet) {
+        memos.remove(atOffsets: offsets)
+    }
+
+    // MARK: - 初期化（リンクと設定を初期状態に戻す。メモは残す）
+
+    func resetLinksAndSettings() {
+        links = AppState.defaultLinks()
+        settings = XSettings()
+    }
+
+    // MARK: - 保存
+
+    private func saveLinks() {
+        if let data = try? JSONEncoder().encode(links) { ud.set(data, forKey: linksKey) }
+    }
+    private func saveMemos() {
+        if let data = try? JSONEncoder().encode(memos) { ud.set(data, forKey: memosKey) }
+    }
+    private func saveSettings() {
+        if let data = try? JSONEncoder().encode(settings) { ud.set(data, forKey: settingsKey) }
+    }
+}
