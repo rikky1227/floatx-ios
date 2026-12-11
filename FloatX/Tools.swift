@@ -1,1 +1,280 @@
-aW1wb3J0IFN3aWZ0VUkKCi8vIE1BUks6IC0g6Zu75Y2T44Ko44Oz44K444Oz77yI5Zub5YmH5ryU566X44O75ous5byn44O7JeODu+Wwj+aVsOOAguWGjeW4sOS4i+mZjeODkeODvOOCte+8iQoKc3RydWN0IENhbGNFbmdpbmUgewogICAgc3RhdGljIGZ1bmMgZXZhbHVhdGUoXyByYXc6IFN0cmluZykgLT4gRG91YmxlPyB7CiAgICAgICAgbGV0IHMgPSByYXcucmVwbGFjaW5nT2NjdXJyZW5jZXMob2Y6ICLDlyIsIHdpdGg6ICIqIikKICAgICAgICAgICAgICAgICAgIC5yZXBsYWNpbmdPY2N1cnJlbmNlcyhvZjogIsO3Iiwgd2l0aDogIi8iKQogICAgICAgICAgICAgICAgICAgLnJlcGxhY2luZ09jY3VycmVuY2VzKG9mOiAiICIsIHdpdGg6ICIiKQogICAgICAgIGd1YXJkICFzLmlzRW1wdHkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgIHZhciBwYXJzZXIgPSBQYXJzZXIoY2hhcnM6IEFycmF5KHMpKQogICAgICAgIGd1YXJkIGxldCB2YWx1ZSA9IHBhcnNlci5wYXJzZUV4cHJlc3Npb24oKSwgcGFyc2VyLmF0RW5kIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICByZXR1cm4gdmFsdWUKICAgIH0KCiAgICBzdGF0aWMgZnVuYyBmb3JtYXQoXyB2OiBEb3VibGUpIC0+IFN0cmluZyB7CiAgICAgICAgaWYgdi5pc05hTiB8fCB2LmlzSW5maW5pdGUgeyByZXR1cm4gIuOCqOODqeODvCIgfQogICAgICAgIGlmIHYgPT0gdi5yb3VuZGVkKCkgJiYgYWJzKHYpIDwgMWUxNSB7CiAgICAgICAgICAgIHJldHVybiBTdHJpbmcoSW50NjQodikpCiAgICAgICAgfQogICAgICAgIHZhciBzID0gU3RyaW5nKGZvcm1hdDogIiUuOGYiLCB2KQogICAgICAgIHdoaWxlIHMuaGFzU3VmZml4KCIwIikgeyBzLnJlbW92ZUxhc3QoKSB9CiAgICAgICAgaWYgcy5oYXNTdWZmaXgoIi4iKSB7IHMucmVtb3ZlTGFzdCgpIH0KICAgICAgICByZXR1cm4gcwogICAgfQoKICAgIHByaXZhdGUgc3RydWN0IFBhcnNlciB7CiAgICAgICAgbGV0IGNoYXJzOiBbQ2hhcmFjdGVyXQogICAgICAgIHZhciBwb3MgPSAwCiAgICAgICAgdmFyIGF0RW5kOiBCb29sIHsgcG9zID49IGNoYXJzLmNvdW50IH0KCiAgICAgICAgbXV0YXRpbmcgZnVuYyBwYXJzZUV4cHJlc3Npb24oKSAtPiBEb3VibGU/IHsKICAgICAgICAgICAgZ3VhcmQgdmFyIHZhbHVlID0gcGFyc2VUZXJtKCkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgICAgICB3aGlsZSAhYXRFbmQgJiYgKGNoYXJzW3Bvc10gPT0gIisiIHx8IGNoYXJzW3Bvc10gPT0gIi0iKSB7CiAgICAgICAgICAgICAgICBsZXQgb3AgPSBjaGFyc1twb3NdOyBwb3MgKz0gMQogICAgICAgICAgICAgICAgZ3VhcmQgbGV0IHJocyA9IHBhcnNlVGVybSgpIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICAgICAgICAgIHZhbHVlID0gKG9wID09ICIrIikgPyB2YWx1ZSArIHJocyA6IHZhbHVlIC0gcmhzCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHZhbHVlCiAgICAgICAgfQoKICAgICAgICBtdXRhdGluZyBmdW5jIHBhcnNlVGVybSgpIC0+IERvdWJsZT8gewogICAgICAgICAgICBndWFyZCB2YXIgdmFsdWUgPSBwYXJzZUZhY3RvcigpIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICAgICAgd2hpbGUgIWF0RW5kICYmIChjaGFyc1twb3NdID09ICIqIiB8fCBjaGFyc1twb3NdID09ICIvIikgewogICAgICAgICAgICAgICAgbGV0IG9wID0gY2hhcnNbcG9zXTsgcG9zICs9IDEKICAgICAgICAgICAgICAgIGd1YXJkIGxldCByaHMgPSBwYXJzZUZhY3RvcigpIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICAgICAgICAgIGlmIG9wID09ICIvIiAmJiByaHMgPT0gMCB7IHJldHVybiBuaWwgfQogICAgICAgICAgICAgICAgdmFsdWUgPSAob3AgPT0gIioiKSA/IHZhbHVlICogcmhzIDogdmFsdWUgLyByaHMKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gdmFsdWUKICAgICAgICB9CgogICAgICAgIG11dGF0aW5nIGZ1bmMgcGFyc2VGYWN0b3IoKSAtPiBEb3VibGU/IHsKICAgICAgICAgICAgZ3VhcmQgIWF0RW5kIGVsc2UgeyByZXR1cm4gbmlsIH0KICAgICAgICAgICAgdmFyIHZhbHVlOiBEb3VibGU/CiAgICAgICAgICAgIGlmIGNoYXJzW3Bvc10gPT0gIi0iIHsKICAgICAgICAgICAgICAgIHBvcyArPSAxCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgdiA9IHBhcnNlRmFjdG9yKCkgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgICAgICAgICAgdmFsdWUgPSAtdgogICAgICAgICAgICB9IGVsc2UgaWYgY2hhcnNbcG9zXSA9PSAiKCIgewogICAgICAgICAgICAgICAgcG9zICs9IDEKICAgICAgICAgICAgICAgIGd1YXJkIGxldCB2ID0gcGFyc2VFeHByZXNzaW9uKCksICFhdEVuZCwgY2hhcnNbcG9zXSA9PSAiKSIgZWxzZSB7IHJldHVybiBuaWwgfQogICAgICAgICAgICAgICAgcG9zICs9IDEKICAgICAgICAgICAgICAgIHZhbHVlID0gdgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFyIG51bSA9ICIiCiAgICAgICAgICAgICAgICB3aGlsZSAhYXRFbmQgJiYgKGNoYXJzW3Bvc10uaXNOdW1iZXIgfHwgY2hhcnNbcG9zXSA9PSAiLiIpIHsKICAgICAgICAgICAgICAgICAgICBudW0uYXBwZW5kKGNoYXJzW3Bvc10pOyBwb3MgKz0gMQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZ3VhcmQgbGV0IHYgPSBEb3VibGUobnVtKSBlbHNlIHsgcmV0dXJuIG5pbCB9CiAgICAgICAgICAgICAgICB2YWx1ZSA9IHYKICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDlvoznva4gJSDvvIjkvos6IDUwJSA9IDAuNe+8iQogICAgICAgICAgICB3aGlsZSAhYXRFbmQgJiYgY2hhcnNbcG9zXSA9PSAiJSIgewogICAgICAgICAgICAgICAgcG9zICs9IDEKICAgICAgICAgICAgICAgIHZhbHVlID0gKHZhbHVlID8/IDApIC8gMTAwLjAKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gdmFsdWUKICAgICAgICB9CiAgICB9Cn0KCi8vIE1BUks6IC0g6Zu75Y2TCgpzdHJ1Y3QgQ2FsY3VsYXRvclZpZXc6IFZpZXcgewogICAgQFN0YXRlIHByaXZhdGUgdmFyIGV4cHIgPSAiIgoKICAgIHByaXZhdGUgbGV0IHJvd3M6IFtbU3RyaW5nXV0gPSBbCiAgICAgICAgWyJDIiwgIuKMqyIsICIlIiwgIsO3Il0sCiAgICAgICAgWyI3IiwgIjgiLCAiOSIsICLDlyJdLAogICAgICAgIFsiNCIsICI1IiwgIjYiLCAiLSJdLAogICAgICAgIFsiMSIsICIyIiwgIjMiLCAiKyJdLAogICAgICAgIFsiKCIsICIwIiwgIi4iLCAiKSJdLAogICAgICAgIFsiPSJdLAogICAgXQoKICAgIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgICAgIFZTdGFjayhzcGFjaW5nOiAxMikgewogICAgICAgICAgICBUZXh0KGV4cHIuaXNFbXB0eSA/ICIwIiA6IGV4cHIpCiAgICAgICAgICAgICAgICAuZm9udCguc3lzdGVtKHNpemU6IDM0LCB3ZWlnaHQ6IC5ib2xkLCBkZXNpZ246IC5tb25vc3BhY2VkKSkKICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLndoaXRlKQogICAgICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHksIGFsaWdubWVudDogLnRyYWlsaW5nKQogICAgICAgICAgICAgICAgLnBhZGRpbmcoKQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQoQ29sb3IuZnhDYXJkKQogICAgICAgICAgICAgICAgLmNvcm5lclJhZGl1cygxNCkKICAgICAgICAgICAgRm9yRWFjaChyb3dzLmluZGljZXMsIGlkOiBcLnNlbGYpIHsgciBpbgogICAgICAgICAgICAgICAgSFN0YWNrKHNwYWNpbmc6IDEwKSB7CiAgICAgICAgICAgICAgICAgICAgRm9yRWFjaChyb3dzW3JdLCBpZDogXC5zZWxmKSB7IGtleSBpbgogICAgICAgICAgICAgICAgICAgICAgICBCdXR0b24geyB0YXAoa2V5KSB9IGxhYmVsOiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGtleSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZm9udCgudGl0bGUzLmJvbGQoKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZENvbG9yKC53aGl0ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZnJhbWUobWF4V2lkdGg6IC5pbmZpbml0eSwgbWluSGVpZ2h0OiA1MikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChrZXkgPT0gIj0iID8gQ29sb3IuZnhBY2NlbnQgOiBDb2xvci5meENhcmQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmNvcm5lclJhZGl1cygxMikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBTcGFjZXIoKQogICAgICAgIH0KICAgICAgICAucGFkZGluZygxNikKICAgICAgICAuYmFja2dyb3VuZChDb2xvci5meE5hdnkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIHRhcChfIGtleTogU3RyaW5nKSB7CiAgICAgICAgc3dpdGNoIGtleSB7CiAgICAgICAgY2FzZSAiQyI6IGV4cHIgPSAiIgogICAgICAgIGNhc2UgIuKMqyI6IGlmICFleHByLmlzRW1wdHkgeyBleHByLnJlbW92ZUxhc3QoKSB9CiAgICAgICAgY2FzZSAiPSI6CiAgICAgICAgICAgIGlmIGxldCB2ID0gQ2FsY0VuZ2luZS5ldmFsdWF0ZShleHByKSB7CiAgICAgICAgICAgICAgICBleHByID0gQ2FsY0VuZ2luZS5mb3JtYXQodikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGV4cHIgPSAi44Ko44Op44O8IgogICAgICAgICAgICB9CiAgICAgICAgZGVmYXVsdDogZXhwciArPSBrZXkKICAgICAgICB9CiAgICB9Cn0KCi8vIE1BUks6IC0g44Oh44OiCgpzdHJ1Y3QgTWVtb1ZpZXc6IFZpZXcgewogICAgQEVudmlyb25tZW50T2JqZWN0IHZhciBzdGF0ZTogQXBwU3RhdGUKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBkcmFmdCA9ICIiCgogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICAgICAgVlN0YWNrKHNwYWNpbmc6IDEyKSB7CiAgICAgICAgICAgIEhTdGFjayB7CiAgICAgICAgICAgICAgICBUZXh0RmllbGQoIuODoeODouOCkuabuOOBjyIsIHRleHQ6ICRkcmFmdCkKICAgICAgICAgICAgICAgICAgICAudGV4dEZpZWxkU3R5bGUoLnJvdW5kZWRCb3JkZXIpCiAgICAgICAgICAgICAgICBCdXR0b24oIui/veWKoCIpIHsKICAgICAgICAgICAgICAgICAgICBzdGF0ZS5hZGRNZW1vKGRyYWZ0KQogICAgICAgICAgICAgICAgICAgIGRyYWZ0ID0gIiIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5idXR0b25TdHlsZSguYm9yZGVyZWRQcm9taW5lbnQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgc3RhdGUubWVtb3MuaXNFbXB0eSB7CiAgICAgICAgICAgICAgICBUZXh0KCLjg6Hjg6Ljga/jgb7jgaDjgYLjgorjgb7jgZvjgpMiKQogICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoLnRvcCwgMjQpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBMaXN0IHsKICAgICAgICAgICAgICAgICAgICBGb3JFYWNoKHN0YXRlLm1lbW9zKSB7IG1lbW8gaW4KICAgICAgICAgICAgICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQobWVtby50ZXh0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChtZW1vLmRhdGUsIHN0eWxlOiAuZGF0ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZENvbG9yKC5ncmF5KQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIC5vbkRlbGV0ZSB7IHN0YXRlLmRlbGV0ZU1lbW8oYXQ6ICQwKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAubGlzdFN0eWxlKC5wbGFpbikKICAgICAgICAgICAgfQogICAgICAgICAgICBTcGFjZXIoKQogICAgICAgIH0KICAgICAgICAucGFkZGluZygxNikKICAgICAgICAuYmFja2dyb3VuZChDb2xvci5meE5hdnkpCiAgICB9Cn0KCi8vIE1BUks6IC0g44K/44Kk44Oe44O8CgpzdHJ1Y3QgVGltZXJWaWV3OiBWaWV3IHsKICAgIEBTdGF0ZSBwcml2YXRlIHZhciBtaW51dGVzID0gNQogICAgQFN0YXRlIHByaXZhdGUgdmFyIHNlY29uZHMgPSAwCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgcmVtYWluaW5nID0gMAogICAgQFN0YXRlIHByaXZhdGUgdmFyIHJ1bm5pbmcgPSBmYWxzZQogICAgcHJpdmF0ZSBsZXQgdGlja2VyID0gVGltZXIucHVibGlzaChldmVyeTogMSwgb246IC5tYWluLCBpbjogLmNvbW1vbikuYXV0b2Nvbm5lY3QoKQoKICAgIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgICAgIFZTdGFjayhzcGFjaW5nOiAxOCkgewogICAgICAgICAgICBUZXh0KFN0cmluZyhmb3JtYXQ6ICIlMDJkOiUwMmQiLCByZW1haW5pbmcgLyA2MCwgcmVtYWluaW5nICUgNjApKQogICAgICAgICAgICAgICAgLmZvbnQoLnN5c3RlbShzaXplOiA1Niwgd2VpZ2h0OiAuYm9sZCwgZGVzaWduOiAubW9ub3NwYWNlZCkpCiAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZENvbG9yKHJlbWFpbmluZyA9PSAwICYmICFydW5uaW5nID8gLmdyYXkgOiAud2hpdGUpCiAgICAgICAgICAgIEhTdGFjayB7CiAgICAgICAgICAgICAgICBTdGVwcGVyKCLliIY6IFwobWludXRlcykiLCB2YWx1ZTogJG1pbnV0ZXMsIGluOiAwLi4uMTgwKQogICAgICAgICAgICAgICAgU3RlcHBlcigi56eSOiBcKHNlY29uZHMpIiwgdmFsdWU6ICRzZWNvbmRzLCBpbjogMC4uLjU5KQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLndoaXRlKQogICAgICAgICAgICBIU3RhY2soc3BhY2luZzogMTIpIHsKICAgICAgICAgICAgICAgIEJ1dHRvbihydW5uaW5nID8gIuS4gOaZguWBnOatoiIgOiAi44K544K/44O844OIIikgewogICAgICAgICAgICAgICAgICAgIGlmIHJ1bm5pbmcgewogICAgICAgICAgICAgICAgICAgICAgICBydW5uaW5nID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBpZiByZW1haW5pbmcgPT0gMCB7IHJlbWFpbmluZyA9IG1pbnV0ZXMgKiA2MCArIHNlY29uZHMgfQogICAgICAgICAgICAgICAgICAgICAgICBpZiByZW1haW5pbmcgPiAwIHsgcnVubmluZyA9IHRydWUgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5idXR0b25TdHlsZSguYm9yZGVyZWRQcm9taW5lbnQpCiAgICAgICAgICAgICAgICBCdXR0b24oIuODquOCu+ODg+ODiCIpIHsKICAgICAgICAgICAgICAgICAgICBydW5uaW5nID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICByZW1haW5pbmcgPSAwCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuYnV0dG9uU3R5bGUoLmJvcmRlcmVkKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIHJlbWFpbmluZyA9PSAwICYmICFydW5uaW5nIHsKICAgICAgICAgICAgICAgIFRleHQoIuaZgumWk+OCkuioreWumuOBl+OBpuOCueOCv+ODvOODiCIpCiAgICAgICAgICAgICAgICAgICAgLmZvcmVncm91bmRDb2xvciguZ3JheSkuZm9udCguY2FwdGlvbikKICAgICAgICAgICAgfQogICAgICAgICAgICBTcGFjZXIoKQogICAgICAgIH0KICAgICAgICAucGFkZGluZygxNikKICAgICAgICAuYmFja2dyb3VuZChDb2xvci5meE5hdnkpCiAgICAgICAgLm9uUmVjZWl2ZSh0aWNrZXIpIHsgXyBpbgogICAgICAgICAgICBpZiBydW5uaW5nICYmIHJlbWFpbmluZyA+IDAgewogICAgICAgICAgICAgICAgcmVtYWluaW5nIC09IDEKICAgICAgICAgICAgICAgIGlmIHJlbWFpbmluZyA9PSAwIHsgcnVubmluZyA9IGZhbHNlIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKLy8gTUFSSzogLSDmpJzntKIKCnN0cnVjdCBTZWFyY2hWaWV3OiBWaWV3IHsKICAgIEBFbnZpcm9ubWVudE9iamVjdCB2YXIgc3RhdGU6IEFwcFN0YXRlCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgcXVlcnkgPSAiIgoKICAgIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgICAgIFZTdGFjayhzcGFjaW5nOiAxNCkgewogICAgICAgICAgICBUZXh0RmllbGQoIuaknOe0ouODr+ODvOODiSIsIHRleHQ6ICRxdWVyeSkKICAgICAgICAgICAgICAgIC50ZXh0RmllbGRTdHlsZSgucm91bmRlZEJvcmRlcikKICAgICAgICAgICAgICAgIC5vblN1Ym1pdCB7IHNlYXJjaCgpIH0KICAgICAgICAgICAgQnV0dG9uKCJHb29nbGXjgafmpJzntKIiKSB7IHNlYXJjaCgpIH0KICAgICAgICAgICAgICAgIC5idXR0b25TdHlsZSguYm9yZGVyZWRQcm9taW5lbnQpCiAgICAgICAgICAgIFRleHQoIuaknOe0ouOBr1NhZmFyae+8iEdvb2dsZeaknOe0ou+8ieOBp+mWi+OBjeOBvuOBmSIpCiAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZENvbG9yKC5ncmF5KQogICAgICAgICAgICBTcGFjZXIoKQogICAgICAgIH0KICAgICAgICAucGFkZGluZygxNikKICAgICAgICAuYmFja2dyb3VuZChDb2xvci5meE5hdnkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW5jIHNlYXJjaCgpIHsKICAgICAgICBsZXQgcSA9IHF1ZXJ5LnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzKQogICAgICAgIGd1YXJkICFxLmlzRW1wdHksCiAgICAgICAgICAgICAgbGV0IGVuY29kZWQgPSBxLmFkZGluZ1BlcmNlbnRFbmNvZGluZyh3aXRoQWxsb3dlZENoYXJhY3RlcnM6IC51cmxRdWVyeUFsbG93ZWQpIGVsc2UgeyByZXR1cm4gfQogICAgICAgIHN0YXRlLm9wZW5XZWIoImh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vc2VhcmNoP3E9XChlbmNvZGVkKSIpCiAgICB9Cn0KCi8vIE1BUks6IC0g5pmC6KiICgpzdHJ1Y3QgQ2xvY2tWaWV3OiBWaWV3IHsKICAgIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgICAgIFRpbWVsaW5lVmlldygucGVyaW9kaWMoZnJvbTogLm5vdywgYnk6IDEpKSB7IGNvbnRleHQgaW4KICAgICAgICAgICAgVlN0YWNrKHNwYWNpbmc6IDEwKSB7CiAgICAgICAgICAgICAgICBUZXh0KGNvbnRleHQuZGF0ZSwgZm9ybWF0OiAuZGF0ZVRpbWUuaG91cigpLm1pbnV0ZSgpLnNlY29uZCgpKQogICAgICAgICAgICAgICAgICAgIC5mb250KC5zeXN0ZW0oc2l6ZTogNTIsIHdlaWdodDogLmJvbGQsIGRlc2lnbjogLm1vbm9zcGFjZWQpKQogICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLndoaXRlKQogICAgICAgICAgICAgICAgVGV4dChjb250ZXh0LmRhdGUsIGZvcm1hdDogLmRhdGVUaW1lLnllYXIoKS5tb250aCgpLmRheSgpLndlZWtkYXkoKSkKICAgICAgICAgICAgICAgICAgICAuZm9udCgudGl0bGUzKQogICAgICAgICAgICAgICAgICAgIC5mb3JlZ3JvdW5kQ29sb3IoLmdyYXkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHksIG1heEhlaWdodDogLmluZmluaXR5KQogICAgICAgICAgICAuYmFja2dyb3VuZChDb2xvci5meE5hdnkpCiAgICAgICAgfQogICAgfQp9Cg==
+import SwiftUI
+
+// MARK: - 電卓エンジン（四則演算・括弧・%・小数。再帰下降パーサ）
+
+struct CalcEngine {
+    static func evaluate(_ raw: String) -> Double? {
+        let s = raw.replacingOccurrences(of: "×", with: "*")
+                   .replacingOccurrences(of: "÷", with: "/")
+                   .replacingOccurrences(of: " ", with: "")
+        guard !s.isEmpty else { return nil }
+        var parser = Parser(chars: Array(s))
+        guard let value = parser.parseExpression(), parser.atEnd else { return nil }
+        return value
+    }
+
+    static func format(_ v: Double) -> String {
+        if v.isNaN || v.isInfinite { return "エラー" }
+        if v == v.rounded() && abs(v) < 1e15 {
+            return String(Int64(v))
+        }
+        var s = String(format: "%.8f", v)
+        while s.hasSuffix("0") { s.removeLast() }
+        if s.hasSuffix(".") { s.removeLast() }
+        return s
+    }
+
+    private struct Parser {
+        let chars: [Character]
+        var pos = 0
+        var atEnd: Bool { pos >= chars.count }
+
+        mutating func parseExpression() -> Double? {
+            guard var value = parseTerm() else { return nil }
+            while !atEnd && (chars[pos] == "+" || chars[pos] == "-") {
+                let op = chars[pos]; pos += 1
+                guard let rhs = parseTerm() else { return nil }
+                value = (op == "+") ? value + rhs : value - rhs
+            }
+            return value
+        }
+
+        mutating func parseTerm() -> Double? {
+            guard var value = parseFactor() else { return nil }
+            while !atEnd && (chars[pos] == "*" || chars[pos] == "/") {
+                let op = chars[pos]; pos += 1
+                guard let rhs = parseFactor() else { return nil }
+                if op == "/" && rhs == 0 { return nil }
+                value = (op == "*") ? value * rhs : value / rhs
+            }
+            return value
+        }
+
+        mutating func parseFactor() -> Double? {
+            guard !atEnd else { return nil }
+            var value: Double?
+            if chars[pos] == "-" {
+                pos += 1
+                guard let v = parseFactor() else { return nil }
+                value = -v
+            } else if chars[pos] == "(" {
+                pos += 1
+                guard let v = parseExpression(), !atEnd, chars[pos] == ")" else { return nil }
+                pos += 1
+                value = v
+            } else {
+                var num = ""
+                while !atEnd && (chars[pos].isNumber || chars[pos] == ".") {
+                    num.append(chars[pos]); pos += 1
+                }
+                guard let v = Double(num) else { return nil }
+                value = v
+            }
+            // 後置 % （例: 50% = 0.5）
+            while !atEnd && chars[pos] == "%" {
+                pos += 1
+                value = (value ?? 0) / 100.0
+            }
+            return value
+        }
+    }
+}
+
+// MARK: - 電卓
+
+struct CalculatorView: View {
+    @State private var expr = ""
+
+    private let rows: [[String]] = [
+        ["C", "⌫", "%", "÷"],
+        ["7", "8", "9", "×"],
+        ["4", "5", "6", "-"],
+        ["1", "2", "3", "+"],
+        ["(", "0", ".", ")"],
+        ["="],
+    ]
+
+    var body: some View {
+        VStack(spacing: 12) {
+            Text(expr.isEmpty ? "0" : expr)
+                .font(.system(size: 34, weight: .bold, design: .monospaced))
+                .foregroundColor(.white)
+                .frame(maxWidth: .infinity, alignment: .trailing)
+                .padding()
+                .background(Color.fxCard)
+                .cornerRadius(14)
+            ForEach(rows.indices, id: \.self) { r in
+                HStack(spacing: 10) {
+                    ForEach(rows[r], id: \.self) { key in
+                        Button { tap(key) } label: {
+                            Text(key)
+                                .font(.title3.bold())
+                                .foregroundColor(.white)
+                                .frame(maxWidth: .infinity, minHeight: 52)
+                                .background(key == "=" ? Color.fxAccent : Color.fxCard)
+                                .cornerRadius(12)
+                        }
+                    }
+                }
+            }
+            Spacer()
+        }
+        .padding(16)
+        .background(Color.fxNavy)
+    }
+
+    private func tap(_ key: String) {
+        switch key {
+        case "C": expr = ""
+        case "⌫": if !expr.isEmpty { expr.removeLast() }
+        case "=":
+            if let v = CalcEngine.evaluate(expr) {
+                expr = CalcEngine.format(v)
+            } else {
+                expr = "エラー"
+            }
+        default: expr += key
+        }
+    }
+}
+
+// MARK: - メモ
+
+struct MemoView: View {
+    @EnvironmentObject var state: AppState
+    @State private var draft = ""
+
+    var body: some View {
+        VStack(spacing: 12) {
+            HStack {
+                TextField("メモを書く", text: $draft)
+                    .textFieldStyle(.roundedBorder)
+                Button("追加") {
+                    state.addMemo(draft)
+                    draft = ""
+                }
+                .buttonStyle(.borderedProminent)
+            }
+            if state.memos.isEmpty {
+                Text("メモはまだありません")
+                    .foregroundColor(.gray)
+                    .padding(.top, 24)
+            } else {
+                List {
+                    ForEach(state.memos) { memo in
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(memo.text)
+                            Text(memo.date, style: .date)
+                                .font(.caption).foregroundColor(.gray)
+                        }
+                    }
+                    .onDelete { state.deleteMemo(at: $0) }
+                }
+                .listStyle(.plain)
+            }
+            Spacer()
+        }
+        .padding(16)
+        .background(Color.fxNavy)
+    }
+}
+
+// MARK: - タイマー
+
+struct TimerView: View {
+    @State private var minutes = 5
+    @State private var seconds = 0
+    @State private var remaining = 0
+    @State private var running = false
+    private let ticker = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
+
+    var body: some View {
+        VStack(spacing: 18) {
+            Text(String(format: "%02d:%02d", remaining / 60, remaining % 60))
+                .font(.system(size: 56, weight: .bold, design: .monospaced))
+                .foregroundColor(remaining == 0 && !running ? .gray : .white)
+            HStack {
+                Stepper("分: \(minutes)", value: $minutes, in: 0...180)
+                Stepper("秒: \(seconds)", value: $seconds, in: 0...59)
+            }
+            .foregroundColor(.white)
+            HStack(spacing: 12) {
+                Button(running ? "一時停止" : "スタート") {
+                    if running {
+                        running = false
+                    } else {
+                        if remaining == 0 { remaining = minutes * 60 + seconds }
+                        if remaining > 0 { running = true }
+                    }
+                }
+                .buttonStyle(.borderedProminent)
+                Button("リセット") {
+                    running = false
+                    remaining = 0
+                }
+                .buttonStyle(.bordered)
+            }
+            if remaining == 0 && !running {
+                Text("時間を設定してスタート")
+                    .foregroundColor(.gray).font(.caption)
+            }
+            Spacer()
+        }
+        .padding(16)
+        .background(Color.fxNavy)
+        .onReceive(ticker) { _ in
+            if running && remaining > 0 {
+                remaining -= 1
+                if remaining == 0 { running = false }
+            }
+        }
+    }
+}
+
+// MARK: - 検索
+
+struct SearchView: View {
+    @EnvironmentObject var state: AppState
+    @State private var query = ""
+
+    var body: some View {
+        VStack(spacing: 14) {
+            TextField("検索ワード", text: $query)
+                .textFieldStyle(.roundedBorder)
+                .onSubmit { search() }
+            Button("Googleで検索") { search() }
+                .buttonStyle(.borderedProminent)
+            Text("検索はSafari（Google検索）で開きます")
+                .font(.caption).foregroundColor(.gray)
+            Spacer()
+        }
+        .padding(16)
+        .background(Color.fxNavy)
+    }
+
+    private func search() {
+        let q = query.trimmingCharacters(in: .whitespaces)
+        guard !q.isEmpty,
+              let encoded = q.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) else { return }
+        state.openWeb("https://www.google.com/search?q=\(encoded)")
+    }
+}
+
+// MARK: - 時計
+
+struct ClockView: View {
+    var body: some View {
+        TimelineView(.periodic(from: .now, by: 1)) { context in
+            VStack(spacing: 10) {
+                Text(context.date, format: .dateTime.hour().minute().second())
+                    .font(.system(size: 52, weight: .bold, design: .monospaced))
+                    .foregroundColor(.white)
+                Text(context.date, format: .dateTime.year().month().day().weekday())
+                    .font(.title3)
+                    .foregroundColor(.gray)
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Color.fxNavy)
+        }
+    }
+}
