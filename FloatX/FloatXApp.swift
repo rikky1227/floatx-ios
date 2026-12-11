@@ -1,1 +1,14 @@
-aW1wb3J0IFN3aWZ0VUkKCkBtYWluCnN0cnVjdCBGbG9hdFhBcHA6IEFwcCB7CiAgICBAU3RhdGVPYmplY3QgcHJpdmF0ZSB2YXIgc3RhdGUgPSBBcHBTdGF0ZSgpCgogICAgdmFyIGJvZHk6IHNvbWUgU2NlbmUgewogICAgICAgIFdpbmRvd0dyb3VwIHsKICAgICAgICAgICAgQ29udGVudFZpZXcoKQogICAgICAgICAgICAgICAgLmVudmlyb25tZW50T2JqZWN0KHN0YXRlKQogICAgICAgICAgICAgICAgLnByZWZlcnJlZENvbG9yU2NoZW1lKC5kYXJrKQogICAgICAgIH0KICAgIH0KfQo=
+import SwiftUI
+
+@main
+struct FloatXApp: App {
+    @StateObject private var state = AppState()
+
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+                .environmentObject(state)
+                .preferredColorScheme(.dark)
+        }
+    }
+}
