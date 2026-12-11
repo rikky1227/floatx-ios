@@ -1,0 +1,41 @@
+name: Build unsigned IPA
+
+# mainへpushされたら自動で実行される。GitHubの画面から手動でも実行できる
+# （Actionsタブ → Build unsigned IPA → Run workflow）
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: ソースを取得
+        uses: actions/checkout@v4
+
+      - name: 署名なしでビルド
+        run: |
+          xcodebuild \
+            -project FloatX.xcodeproj \
+            -scheme FloatX \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: 未署名IPAにパッケージ
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/FloatX.app Payload/
+          zip -qry FloatX-unsigned.ipa Payload
+
+      - name: IPAをダウンロード可能にする
+        uses: actions/upload-artifact@v4
+        with:
+          name: FloatX-unsigned-ipa
+          path: FloatX-unsigned.ipa
+          if-no-files-found: error
